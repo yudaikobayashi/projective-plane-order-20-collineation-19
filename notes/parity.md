@@ -13,7 +13,7 @@
 - 9.1: in a 2-subgroup of Aut Π, all involutions share their axis or all share their centre, and there are **at most 3** of them.
 - 9.2: for an element ρ of order 3 of Fano type, the Sylow 2-subgroups of N(⟨ρ⟩) have order ≤ 4.
 - 9.3: Aut Π has no subgroup S₄.
-- 9.4: a {2, 3}-subgroup of Aut Π has order ≤ 36, or is one of two groups of order 48 or one group of order 108 (§4).
+- 9.4: a {2, 3}-subgroup of Aut Π has order ≤ 36, or is one of two groups of order 48 or one group of order 108 (§4). The group of order 108 is removed in [`charparity.md`](charparity.md) (Theorem 11, no Z₃ × Z₂²), so the order is ≤ 48.
 
 **Known and new.** The tool of Lemma P, the orbit-matrix identity A U Aᵀ = nW + wwᵀ and its determinant, is standard (Hughes; Lander, *Symmetric Designs: An Algebraic Approach*, 1983, orbit matrices). What is new here is its use for groups of a given isomorphism type. We have not checked whether the type-level statement of Theorem 9 is in the literature.
 
@@ -75,7 +75,7 @@ This refines Theorem 3 of [`solvable.md`](solvable.md), with the same notation: 
 | Z₃², type α | \|H\| ≤ 36 (e.g. T × D, T ⋊ Z₄), or **(Z₃² × Z₂²) ⋊ Z₃** (108) |
 | Z₃², type β / γ; 3^{1+2}_+ | order 9 / ≤ 18 / 27 |
 
-So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108.** Orders 54 and 72 do not occur.
+So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108.** Orders 54 and 72 do not occur. (Corollary 11.3 of [`charparity.md`](charparity.md) removes the group of order 108 and shortens several rows: |H| ≤ 48.)
 
 *Proof (changes to Theorem 3 of solvable.md).*
 - **M = 1.** H/D is 1, Z₃ or S₃.
@@ -86,7 +86,7 @@ So **|H| ≤ 36, or H is one of two groups of order 48 or one group of order 108
 - **Z₃², type α.** The kernel on F is M; the image is a 2-group, now of order ≤ 4 (proper subgroup of D₈), or A₄. So |H| ≤ 36 or |H| = 108.
 - The other rows are as in solvable.md. ∎
 
-Not yet excluded, and no contradiction found from P1 or the local conditions: Z₆, S₃, A₄, Z₃ ⋊ Z₄, Z₁₂, Z₁₈, Z₃₆, SL(2, 3), 2O, (Z₄ × Z₄) ⋊ Z₃, the group of order 108, and groups of order 16.
+Not yet excluded, and no contradiction found from P1 or the local conditions: Z₆, S₃, A₄, Z₃ ⋊ Z₄, Z₁₂, Z₁₈, Z₃₆, SL(2, 3), 2O, (Z₄ × Z₄) ⋊ Z₃, and groups of order 16. (The group of order 108 is excluded by Lemma Q\* in [`charparity.md`](charparity.md), which also lists what the character parities leave.)
 
 ## References
 
