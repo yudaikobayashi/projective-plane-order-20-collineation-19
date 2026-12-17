@@ -22,9 +22,18 @@ So Aut Π is the cyclic group of order 19, unless Aut Π contains one of four ex
 
 A7 has also been removed by two independent computer searches; that code will be added here. So the remaining types are **B and A1**.
 
+**Sylow structure** ([`notes/sylow.md`](notes/sylow.md), by hand, Theorem S). For every projective plane Π of order 20:
+
+- |Aut Π| divides 2⁶ · 3³ · 5³ · 7 · 19;
+- there is no collineation of order 17 (a new proof; Cigić 1985 proved this earlier);
+- the Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+, and there is no element of order 27;
+- the Sylow 7-subgroup has order ≤ 7, and the centraliser of an element of order 7 has no element of order 2 or 5.
+
+This uses neither Kramer 1985, Cigić 1985 nor Gordon 1994.
+
 This is a progress report. The goal is to remove all four types, which would prove: *if a plane of order 20 has a collineation of order 19, its full collineation group is Z₁₉.*
 
-> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%.
+> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. Theorem S in [`notes/sylow.md`](notes/sylow.md) is by hand and uses only Ghinelli–Jungnickel, Hall's multiplier theorem and Baer's theorem on involutions; our confidence is 90% (per result in that note).
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -37,12 +46,15 @@ This is a progress report. The goal is to remove all four types, which would pro
 
 | prime | status |
 |---|---|
-| 421 | excluded: no cyclic difference set (Gordon 1994) |
+| 421 | excluded: no cyclic difference set (Gordon 1994); also by hand from Hall's multiplier theorem (Proposition 3 of [`sylow.md`](notes/sylow.md)) |
 | 23 and larger, 11, 13 | excluded: elementary (Lemma 1) |
-| 17 | excluded: Cigić 1985 |
+| 17 | excluded: Cigić 1985; also by hand (Theorem 4 of [`sylow.md`](notes/sylow.md)) |
 | 19, homology | excluded: Kramer 1985 |
-| 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain) |
-| 7, 5, 3, 2 | open |
+| 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
+| 7 | open; Sylow 7-subgroup of order ≤ 7; the centraliser of an element of order 7 has order dividing 3³ · 7 · 19 |
+| 5 | open; Sylow 5-subgroup of order ≤ 5³ |
+| 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+ |
+| 2 | open; Sylow 2-subgroup of order ≤ 2⁶ |
 
 Groups that are known not to occur:
 - the Frobenius group of order 42 (Janko–van Trung 1980);
@@ -52,6 +64,7 @@ Groups that are known not to occur:
 
 - [`notes/order19_normalizer.md`](notes/order19_normalizer.md): the proofs (Lemmas 1–3, Propositions 4–5, Theorem 6) and the status of the four remaining types.
 - [`notes/d19.md`](notes/d19.md): Theorem D with proof, the reduction of D19 to a finite problem, and the computer result with controls.
+- [`notes/sylow.md`](notes/sylow.md): Theorem S (Sylow subgroups of Aut Π for every plane of order 20, no collineation of order 17) with proofs by hand, the results used, controls and confidence.
 - [`code/d19/`](code/d19/): the D19 programs, the certificate, and how to run them.
 
 ## References
@@ -61,6 +74,8 @@ Groups that are known not to occur:
 - E. Kramer, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007); Rad JAZU 413 (1985) 31–37 (zbMATH 0591.51005).
 - Dž. Cigić, Rad (Sarajevo) 78 (1985) 45–51 (zbMATH 0576.51006).
 - Z. Janko, Tran van Trung, On projective planes of order twelve and twenty, Math. Z. 173 (1980) 199–201.
+- M. Hall Jr., Cyclic projective planes, Duke Math. J. 14 (1947) 1079–1090.
+- R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.
 - D. M. Gordon, The prime power conjecture is true for n < 2,000,000, Electron. J. Combin. 1 (1994) #R6.
 
 ## License
