@@ -1,0 +1,9 @@
+priority class = 0x40
+N=3 n=4 mode=0 sym=0 nocol=0
+row-0 patterns: 1 (canonical under 2 multipliers: 1)
+SOL N=3
+1 0 0 
+0 1 0 
+0 0 1 
+row0 #0: nodes=3 sols=1 (candidates 2)
+all row-0 choices done: 1 choices, nodes=3, sols=1

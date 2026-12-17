@@ -125,9 +125,12 @@ N_G(⟨σ⟩)/C_G(σ) embeds in Aut(Z₁₉) ≅ Z₁₈.
 
 ## 6. Status of the four remaining types (2026-12-18)
 
+After D19, the open types are B and A1.
+
+
 | type | group | status |
 |---|---|---|
 | A7 | Z₁₉ ⋊ Z₃ | no plane: two independent computer searches agree (code will be added here) |
 | B | Z₁₉ ⋊ Z₃ | search running; the subcase "f additive" gives no plane |
 | A1 | Z₁₉ ⋊ Z₃ | search running (500 orbit matrices × 2) |
-| D19 | dihedral of order 38 | open; first structural results (each inner ⟨σ⟩-orbit together with the triangle is a hyperoval) not yet independently checked; search to be written |
+| D19 | dihedral of order 38 | **does not occur**: Theorem D (by hand, all even n ≥ 6) and a computer search, two independent pairs of programs plus a certificate; see [`d19.md`](d19.md) and [`../code/d19/`](../code/d19/) |

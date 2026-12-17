@@ -1,0 +1,4 @@
+priority class = 0x40
+SOL | 0 | 1 | 2
+N=3 n=4 sym=0: row0=1 nodes=6 sols=1
+depth profile: 0:1 1:2 2:2 3:1

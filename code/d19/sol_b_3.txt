@@ -1,0 +1,10 @@
+priority class = 0x40
+N=3 n=4
+w=0: rows 1, self-consistent 1
+w=1: rows 1, self-consistent 1
+w=2: rows 1, self-consistent 1
+SOL N=3
+1,1 2,2 
+1,2 2,0 
+1,0 2,1 
+done: nodes=4 sols=1
