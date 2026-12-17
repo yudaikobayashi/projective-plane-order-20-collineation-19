@@ -24,7 +24,7 @@ A7 has also been removed by two independent computer searches; that code will be
 
 **Sylow structure** ([`notes/sylow.md`](notes/sylow.md), by hand, Theorem S). For every projective plane Π of order 20:
 
-- |Aut Π| divides 2⁶ · 3³ · 5³ · 7 · 19;
+- |Aut Π| divides 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400;
 - there is no collineation of order 17 (a new proof; Cigić 1985 proved this earlier);
 - the Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+, and there is no element of order 27;
 - the Sylow 7-subgroup has order ≤ 7, and the centraliser of an element of order 7 has no element of order 2 or 5.
@@ -52,9 +52,9 @@ This is a progress report. The goal is to remove all four types, which would pro
 | 19, homology | excluded: Kramer 1985 |
 | 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
 | 7 | open; Sylow 7-subgroup of order ≤ 7; the centraliser of an element of order 7 has order dividing 3³ · 7 · 19 |
-| 5 | open; Sylow 5-subgroup of order ≤ 5³ |
+| 5 | open; Sylow 5-subgroup of order ≤ 5² |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+ |
-| 2 | open; Sylow 2-subgroup of order ≤ 2⁶ |
+| 2 | open; Sylow 2-subgroup of order ≤ 2⁴; elations with a common axis (or centre) form a 2-group of order ≤ 4 |
 
 Groups that are known not to occur:
 - the Frobenius group of order 42 (Janko–van Trung 1980);

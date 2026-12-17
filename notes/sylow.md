@@ -6,8 +6,9 @@
 
 **Theorem S.** Let Π be a projective plane of order 20 and G = Aut Π.
 
-1. **|G| divides 2⁶ · 3³ · 5³ · 7 · 19 = 28,728,000.** More precisely, the only primes dividing |G| are 2, 3, 5, 7, 19, and the Sylow subgroups satisfy
-   - |Syl₂| ≤ 2⁶, |Syl₅| ≤ 5³ (Proposition 6);
+1. **|G| divides 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400.** More precisely, the only primes dividing |G| are 2, 3, 5, 7, 19, and the Sylow subgroups satisfy
+   - |Syl₂| ≤ 2⁴ (Theorem 14; ≤ 2³ unless all involutions of a Sylow 2-subgroup share the centre and axis of a central one);
+   - |Syl₅| ≤ 5² (Theorem 15);
    - |Syl₃| ≤ 3³ (Proposition 8);
    - |Syl₇| ≤ 7 (Proposition 10);
    - |Syl₁₉| ≤ 19 (Proposition 12).
@@ -62,7 +63,10 @@
 - Suppose a fixed point Q lies off a line l containing at least 2 fixed points. By Lemma 1, Q is the only fixed point off l. For a fixed point R ∈ l, the line QR is fixed and carries exactly 2 fixed points. 2 ≢ 1. Contradiction.
 - So the fixed points are collinear. f = 21 means a whole line is fixed: then the element is a perspectivity of order 5, hence an elation (F4).
 
-*Remark (not used later).* For f ∈ {6, 11, 16} all f fixed lines pass through one point c ∈ l; for f = 1 the fixed point lies on the fixed line (a flag).
+*Remark (used in §7).* The fixed lines of an element of order 5 all pass through one point c, and c ∈ l.
+- The conditions above are self-dual, so the dual argument shows the fixed lines are concurrent, in a point c.
+- If f ≥ 2, l is a fixed line, so c ∈ l.
+- If f = 1, there is one fixed line, and the fixed point lies on ≡ 21 ≡ 1 (mod 5) fixed lines, so on it: a flag. Take c to be the fixed point.
 
 **Proposition 3 (no element of order 421).**
 
@@ -122,7 +126,7 @@
 - The 400 points off m fall into S-orbits of p-power length. Not all of them have length > 400_p, so some orbit has length ≤ 400_p = (20_p)².
 - |S| = |orbit| · |S_R| ≤ (20_p)³. ∎
 
-**Proposition 6.** |Syl₂| ≤ 4³ = 2⁶ and |Syl₅| ≤ 5³.
+**Proposition 6.** |Syl₂| ≤ 4³ = 2⁶ and |Syl₅| ≤ 5³. (A first bound; §7 improves it to 2⁴ and 5².)
 
 *Proof.* Involutions are elations and elements of order 5 have collinear fixed points (Lemma 2), so Lemma 5 applies. ∎
 
@@ -228,13 +232,81 @@ In particular there is no abelian Sylow 3-subgroup of order 27, and Syl₃ ∈ {
 
 *Remark.* Kramer 1985 is needed only for "every element of order 19 is of triangle type"; Proposition 12 then makes them all conjugate to powers of one σ.
 
-## 7. Proof of Theorem S
+## 7. Sharper bounds for p = 2 and p = 5
+
+Facts on elations used here (standard):
+- An elation with centre X and axis m fixes exactly the points of m and exactly the lines through X.
+- The elations with axis m (with 1) form a group E(m), semiregular on the 400 points off m.
+- The elations with centre X and axis m (with 1) form a group E(X, m) of order dividing 20 (semiregular on the 20 points ≠ X of a line through X other than m).
+
+**Lemma 13 (elations with a common axis).** Let A be a p-group of elations with a common axis ℓ (every non-identity element is an elation with axis ℓ). Then |A| ≤ 4 if p = 2, and |A| ≤ 5 if p = 5. Dually for a common centre.
+
+*Proof.*
+- **Key step.** If some point R ∈ ℓ is the centre of no element of A ∖ {1}, then |A| divides 20. Indeed, if 1 ≠ g ∈ A fixes a line m ≠ ℓ through R, then m passes through the centre of g, which is on ℓ, so the centre is m ∩ ℓ = R. So A is semiregular on the 20 lines ≠ ℓ through R.
+- A is semiregular on the 400 points off ℓ, so |A| divides 400.
+- **p = 2.** |A| ≤ 16, so at most 15 points of ℓ are centres. As 15 < 21, the key step gives |A| | 20, so |A| ≤ 4.
+- **p = 5.** |A| ≤ 25. Suppose |A| = 25. For each centre R, A ∩ E(R, ℓ) has order dividing 20, so 1 or 5. So each centre accounts for exactly 4 non-identity elements, and there are 24/4 = 6 < 21 centres. The key step gives 25 | 20. Contradiction. ∎
+
+**Theorem 14.** A 2-subgroup S of G has |S| ≤ 16. Let z ∈ Z(S) be an involution, with centre C and axis ℓ. If S contains an involution with axis ℓ and centre ≠ C, or with centre C and axis ≠ ℓ, then |S| ≤ 8. Otherwise S is semiregular on the 400 points off ℓ.
+
+*Proof.* S commutes with z, so S fixes C and ℓ.
+
+**Step 1: two kinds of involutions.** Let ι ∈ S be an involution, with centre D and axis m.
+- ι fixes C, so C ∈ m. z fixes D, so D ∈ ℓ. Also C ∈ ℓ and D ∈ m.
+- If m ≠ ℓ, then C and D both equal m ∩ ℓ, so D = C.
+- So **m = ℓ or D = C**. Put K = S ∩ E(ℓ) and K′ = S ∩ (elations with centre C, and 1). Both are normal in S, and every involution of S lies in K ∪ K′.
+- By Lemma 13, |K|, |K′| ≤ 4.
+
+**Step 2: the centres in K.** Let Λ = ℓ ∖ {C} (20 points), and Λ₀ the set of centres ≠ C of involutions in K.
+- If K contains an involution ι with centre R ≠ C, then ⟨z, ι⟩ has order 4, so K = {1, z, ι, zι}. The centre of zι is a third point (if it were C, then ι = z · zι would have centre C; if R, then z would have centre R). So |Λ₀| = 2.
+- Otherwise Λ₀ = ∅.
+- S normalises K, so it preserves Λ₀ and acts on Λ ∖ Λ₀.
+
+**Step 3: semiregularity.** Let R ∈ Λ ∖ Λ₀. Then S_R is semiregular on the 20 lines ≠ ℓ through R.
+- Suppose 1 ≠ g ∈ S_R fixes such a line m′. A power ι of g is an involution; it fixes R and m′ (it is in ⟨g⟩) and C and ℓ (it is in S).
+- The fixed points C ≠ R lie on ι's axis, so the axis is ℓ.
+- The fixed line m′ ≠ ℓ passes through ι's centre, which is on ℓ, so the centre is m′ ∩ ℓ = R.
+- So ι ∈ K has centre R ≠ C, i.e. R ∈ Λ₀. Contradiction.
+- Hence |S_R| divides 20, so |S_R| ≤ 4.
+
+**Step 4: the bound.**
+- Λ₀ = ∅: the S-orbits on the 20 points of Λ have 2-power lengths, and 8 ∤ 20, so some orbit has length ≤ 4. So |S| ≤ 4 · 4 = 16.
+- |Λ₀| = 2: on the 18 points of Λ ∖ Λ₀, 4 ∤ 18, so some orbit has length ≤ 2. So |S| ≤ 2 · 4 = 8.
+- Dually, with the 20 lines ≠ ℓ through C and K′: if K′ has an involution with axis ≠ ℓ, then |S| ≤ 8.
+
+**Step 5: the remaining case.** Suppose every involution of S lies in Z₀ = S ∩ E(C, ℓ). Let 1 ≠ g ∈ S fix a point Q ∉ ℓ. Its involution ι fixes Q, so its axis is not ℓ. By Step 1 its centre is C, and its axis is CQ ≠ ℓ. So ι ∉ Z₀. Contradiction. So S is semiregular off ℓ. ∎
+
+*Remark.* If |S| = 16, all involutions of S lie in E(C, ℓ), so there are 1 or 3 of them. If S has exactly one involution, S is cyclic or generalised quaternion.
+
+**Theorem 15.** A 5-subgroup S of G has |S| ≤ 25.
+
+*Preparation.* For τ of order 5 write l_τ for the line containing its fixed points and c_τ for the common point of its fixed lines (Lemma 2 and its Remark; for a flag, c_τ is the fixed point and l_τ the fixed line). Then c_τ ∈ l_τ.
+
+*Proof.* Let z ∈ Z(S) have order 5, c = c_z, l = l_z. S fixes c and l. Let K = S ∩ E(l). By Lemma 13, |K| ≤ 5, so all elements of K ∖ {1} have the same centre.
+
+1. **Stabilisers on l.** Let R ∈ l ∖ {c} and 1 ≠ g ∈ S_R fix a line m′ ≠ l through R. Then a power τ of g of order 5 has l_τ = l (fixed points c ≠ R on l) and c_τ = R (fixed lines l and m′ meet in R). It is not of flag type (two fixed lines).
+2. **An orbit of length 5.** Suppose |S| = 125. The S-orbits on the 20 points of l ∖ {c} have length 1 or 5 (25 > 20).
+   - If all have length 1, S fixes l pointwise, so every element is a perspectivity with axis l, of 5-power order, hence an elation: S ≤ K and |S| ≤ 5. Contradiction.
+   - So there is an orbit O of length 5. The kernel T of S on O has order 25 and fixes the 5 points of O.
+3. **The structure of T.** For R′ ∈ O, T ≤ S_{R′}, and 25 ∤ 20, so T is not semiregular on the 20 lines ≠ l through R′. By step 1 there is τ_{R′} ∈ T of order 5 with c_τ = R′ and l_τ = l.
+   - The 5 subgroups ⟨τ_{R′}⟩ are distinct (different c_τ). Z₂₅ has one subgroup of order 5, so T ≅ Z₅², which has 6. Call the sixth U.
+4. **Orbits of T on lines through R ∈ O.** For R′ ≠ R, the fixed lines of τ_{R′} pass through R′, so the only one through R is l. Let m ≠ l be a line through R. Its stabiliser in T contains none of the 4 subgroups ⟨τ_{R′}⟩, R′ ≠ R, so it is not T. It is not 1, since an orbit of length 25 does not fit in 20 lines. So it has order 5: ⟨τ_R⟩ or U. T has 4 orbits of length 5 on these 20 lines.
+5. **Contradiction.** If U fixes a line m ≠ l through R, then a generator u fixes l and m, so c_u = R. So U appears as a stabiliser for at most one R ∈ O.
+   - For the other ≥ 4 points R′ ∈ O, every stabiliser is ⟨τ_{R′}⟩ (T is abelian, so stabilisers are constant on orbits). So τ_{R′} fixes all 21 lines through R′.
+   - Then τ_{R′} is a perspectivity with centre R′, of order 5, hence an elation, with axis l (fixed points c, R′). So τ_{R′} ∈ K.
+   - Then K has elements with ≥ 4 different centres. Contradiction. ∎
+
+*Remark.* If |S| = 25, S is abelian (order p²).
+
+*Controls.* In PG(2, q) the Sylow p-subgroup of PGL(3, q) (p | q) is the upper unitriangular group U(3, q), of order q³. Its elations with a given axis form a group of order q², and every point of the axis is a centre. So the hypothesis of the key step in Lemma 13 fails, and indeed q² > q. A short computation (q = 4, 5, 8, 16, 32: U(3, q) and random subgroups containing the centre) found no violation of the intermediate claims (semiregularity in Theorem 14 Step 3 and its dual, Step 5, Step 1, and step 1 of Theorem 15). The program is not in this repository.
+
+## 8. Proof of Theorem S
 
 - Primes: ON Lemma 1 (by hand for 11, 13 and ≥ 23), Theorem 4 (17), Proposition 3 (421).
-- Bounds: Propositions 6, 8, 10, 12.
+- Bounds: Theorems 14, 15, Propositions 8, 10, 12.
 - Item 3: Lemma 7 and Theorem 9. Item 4: Propositions 10, 11. ∎
 
-## 8. Confidence
+## 9. Confidence
 
 These are our own estimates after an independent re-derivation of each proof (not peer reviewed).
 
@@ -247,6 +319,9 @@ These are our own estimates after an independent re-derivation of each proof (no
 | Proposition 10 (Sylow 7) | 98% |
 | Proposition 11, items 1–2 | 97% |
 | Proposition 12 (Sylow 19 without Kramer) | 90% |
+| Lemma 13 (common axis) | 98% |
+| Theorem 14 (Sylow 2 ≤ 16) | 97% |
+| Theorem 15 (Sylow 5 ≤ 25) | 96% |
 | Theorem S.1 as a whole | 90% |
 
 ## References
