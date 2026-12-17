@@ -8,6 +8,8 @@
 
 **Theorem N2.** If G is not solvable, then G has a subgroup isomorphic to SL(2, 5) (order 120, with a unique involution).
 
+**This case does not occur:** G has no subgroup SL(2, 5) (Theorem SL of [`sl25.md`](sl25.md)). Hence **G is solvable** ([`solvable.md`](solvable.md)).
+
 **Dependence.**
 - **No computer result and not Kramer 1985.** In particular Proposition H7 and Theorem 7 are not used.
 - The classification of finite simple groups (CFSG), through Lemma 16 of [`order7.md`](order7.md).
@@ -59,7 +61,7 @@
 - SL(2, 7): its central involution commutes with an element of order 7. This contradicts Proposition 11 (item 1) of [`sylow.md`](sylow.md).
 - So X ≅ SL(2, 5). ∎
 
-*Remark.* The case SL(2, 5) is open. Its central involution z is an elation with centre C and axis ℓ, and X fixes the flag (C, ℓ). Its elements of order 3 commute with z, so they fix a flag and are of Fano type; they are inverted only by elements of order 4, so Lemma 18 does not apply.
+*Remark.* The case SL(2, 5) is removed in [`sl25.md`](sl25.md). Its central involution z is an elation with centre C and axis ℓ, and X fixes the flag (C, ℓ). Its elements of order 3 commute with z, so they fix a flag and are of Fano type; they are inverted only by elements of order 4, so Lemma 18 does not apply; [`sl25.md`](sl25.md) uses orbit counting instead.
 
 ## References
 
