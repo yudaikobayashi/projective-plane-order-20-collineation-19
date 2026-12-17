@@ -31,6 +31,8 @@ A7 has also been removed by two independent computer searches; that code will be
 
 This uses neither Kramer 1985, Cigić 1985 nor Gordon 1994.
 
+**Order 7** ([`notes/order7.md`](notes/order7.md), Theorem 7). If Π has a collineation τ of order 7, then either ⟨τ⟩ is normal in Aut Π and |Aut Π| divides 126, or Aut Π ≅ PSL(2,7) or A₇. In particular |Aut Π| ≤ 2520. This uses the classification of finite simple groups and, at one step, Kramer 1985 (no homology of order 19 commutes with τ). Confidence 92%.
+
 This is a progress report. The goal is to remove all four types, which would prove: *if a plane of order 20 has a collineation of order 19, its full collineation group is Z₁₉.*
 
 > **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. Theorem S in [`notes/sylow.md`](notes/sylow.md) is by hand and uses only Ghinelli–Jungnickel, Hall's multiplier theorem and Baer's theorem on involutions; our confidence is 90% (per result in that note).
@@ -51,7 +53,7 @@ This is a progress report. The goal is to remove all four types, which would pro
 | 17 | excluded: Cigić 1985; also by hand (Theorem 4 of [`sylow.md`](notes/sylow.md)) |
 | 19, homology | excluded: Kramer 1985 |
 | 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
-| 7 | open; Sylow 7-subgroup of order ≤ 7; the centraliser of an element of order 7 has order dividing 3³ · 7 · 19 |
+| 7 | open; Sylow 7-subgroup of order ≤ 7; if present, ⟨τ⟩ ⊴ Aut Π with |Aut Π| dividing 126, or Aut Π ≅ PSL(2,7), A₇ ([`order7.md`](notes/order7.md)) |
 | 5 | open; Sylow 5-subgroup of order ≤ 5² |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+ |
 | 2 | open; Sylow 2-subgroup of order ≤ 2⁴; elations with a common axis (or centre) form a 2-group of order ≤ 4 |
@@ -65,6 +67,7 @@ Groups that are known not to occur:
 - [`notes/order19_normalizer.md`](notes/order19_normalizer.md): the proofs (Lemmas 1–3, Propositions 4–5, Theorem 6) and the status of the four remaining types.
 - [`notes/d19.md`](notes/d19.md): Theorem D with proof, the reduction of D19 to a finite problem, and the computer result with controls.
 - [`notes/sylow.md`](notes/sylow.md): Theorem S (Sylow subgroups of Aut Π for every plane of order 20, no collineation of order 17) with proofs by hand, the results used, controls and confidence.
+- [`notes/order7.md`](notes/order7.md): Theorem 7 (Aut Π when there is a collineation of order 7), the list of possible simple groups, and what it depends on.
 - [`code/d19/`](code/d19/): the D19 programs, the certificate, and how to run them.
 
 ## References
