@@ -1,7 +1,12 @@
 # Collineations of order 19 of a projective plane of order 20: the normaliser
 
 Π is a projective plane of order 20 (v = 421 points, 421 is prime), G = Aut Π. All proofs here are by hand.
+
+**The main results (Proposition 4, Theorem 6, Corollary 7) use only [GJ] and the standard facts below.** [K], [C] and [G] are used only in Lemma 1 and in the Remark after Corollary 7.
+
 Results used without proof:
+
+- **[GJ]** D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48, Theorem 5.7(c) (p. S45). It says: if a plane of order n ≡ 4 or 6 (mod 8) has an abelian collineation group of order (n − 1)² that fixes a triangle and is regular on the points off the triangle's sides, then n is a square. We have read this paper.
 
 - **[K]** Kramer (1985), Rad. Mat. 1, 173–177: Π has no homology of order 19. This was proved by computer. We have read only the zbMATH review.
 - **[C]** Cigić (1985), Rad (Sarajevo) 78, 45–51: Π has no collineation of order 17. We have read only the zbMATH review (Zbl 0576.51006).
@@ -29,7 +34,7 @@ Notation: f is the number of fixed points of a collineation. For a collineation 
 
 ## 2. Fixed structures
 
-**Lemma 2.** Every collineation σ of order 19 is either a homology (f = 22) or of *triangle type*: it fixes exactly 3 non-collinear points V₀, V₁, V₂ and exactly the 3 lines through two of them. By [K], every collineation of order 19 is of triangle type.
+**Lemma 2.** Every collineation σ of order 19 is either a homology (f = 22) or of *triangle type*: it fixes exactly 3 non-collinear points V₀, V₁, V₂ and exactly the 3 lines through two of them. (By [K] there is no homology of order 19, but we do not use this for the main results.)
 
 *Proof.*
 - f ≡ 3 (mod 19). A fixed line carries 2 or 21 fixed points, and a fixed point lies on 2 or 21 fixed lines.
@@ -54,7 +59,7 @@ For σ of triangle type, call **edges** the lines L_a (the line opposite V_a, th
 
 ## 3. The centraliser and the Sylow 19-subgroup
 
-Let σ be of order 19 (of triangle type by Lemma 2).
+From now on, σ is a collineation of order 19 of triangle type.
 
 **Proposition 4.** C_G(σ) = ⟨σ⟩, and the Sylow 19-subgroups of G are cyclic of order 19.
 
@@ -71,11 +76,11 @@ Let σ be of order 19 (of triangle type by Lemma 2).
    - But f(τ) ∈ {1, 7} by Lemma 3. Contradiction.
 6. **Conclusion for the centraliser.** By steps 3–5, C_G(σ) has no element of prime order other than 19, so C_G(σ) is a 19-group.
 7. **Elements of order 19 commuting with σ.** Let τ have order 19 and commute with σ. Then τ fixes the vertices, and on each edge's 19 points τ acts as σ^j for some j.
-   - Then τσ^{−j} fixes an edge pointwise, so it is a perspectivity of order 1 or 19.
-   - Elations have order dividing 20, and homologies of order 19 are excluded by [K]. So τ ∈ ⟨σ⟩.
-   - Hence C_G(σ) contains no Z₁₉ × Z₁₉.
+   - Then τσ^{−j} fixes an edge pointwise, so it is a perspectivity of order 1 or 19. Elations have order dividing 20, so it is 1 or a homology with that edge as axis (and the opposite vertex as centre).
+   - Suppose τ ∉ ⟨σ⟩, so that P₂ = ⟨σ, τ⟩ ≅ Z₁₉ × Z₁₉. Doing this for each edge shows that P₂ contains, for each edge L_a, the group K_a of order 19 of homologies with axis L_a and centre V_a. Every non-identity element of P₂ is either in some K_a (54 elements) or of triangle type with the same triangle (306 elements). No non-identity element fixes a point off the edges, so P₂ is regular on those 361 points.
+   - Then P₂ is an abelian group of order (n − 1)² as in [GJ], and n = 20 ≡ 4 (mod 8) is not a square. Contradiction. So τ ∈ ⟨σ⟩, and C_G(σ) contains no Z₁₉ × Z₁₉.
 8. **No Z₃₆₁.** If τ has order 361 and τ¹⁹ = σ, then τ fixes the vertices and acts on an edge's 19 points as some σ^j. Then τ¹⁹ = σ acts trivially there. Contradiction.
-9. So C_G(σ) = ⟨σ⟩. A Sylow 19-subgroup P containing σ has σ in its centre, so P ≤ C_G(σ) and P = ⟨σ⟩. ∎
+9. So C_G(σ) = ⟨σ⟩. Let P be a Sylow 19-subgroup containing σ. If |P| ≥ 361, then ⟨σ⟩ lies in a subgroup of P of order 361 (in a p-group every subgroup of order p lies in one of order p²). That subgroup is abelian, so it lies in C_G(σ). Contradiction. So P = ⟨σ⟩. ∎
 
 ## 4. What can normalise ⟨σ⟩
 
@@ -111,17 +116,21 @@ N_G(⟨σ⟩)/C_G(σ) embeds in Aut(Z₁₉) ≅ Z₁₈.
 *Proof.*
 1. **A normal complement.** P = ⟨σ⟩ is a Sylow 19-subgroup (Proposition 4) and is central in its normaliser. By Burnside's normal p-complement theorem, G = K ⋊ P with K normal and 19 ∤ |K|.
 2. **σ acts fixed-point-freely on K.** C_K(σ) ≤ C_G(σ) ∩ K = 1.
-3. **A σ-invariant Sylow subgroup.** Let r be a prime divisor of |K|; by Lemma 1, r ∈ {2, 3, 5, 7}. The number of Sylow r-subgroups of K divides |K|, so it is prime to 19. Hence ⟨σ⟩ fixes one of them, R.
+3. **A σ-invariant Sylow subgroup.** Let r be a prime divisor of |K|. By the first bullet of the proof of Lemma 1 (which uses no reference), r is 421 or at most 17. The number of Sylow r-subgroups of K divides |K|, so it is prime to 19. Hence ⟨σ⟩ fixes one of them, R.
 4. **The key congruence.** E = Ω₁(Z(R)) is a non-trivial elementary abelian r-group, and σ acts on it fixed-point-freely. Hence |E| ≡ 1 (mod 19).
-   Since the order of r modulo 19 is 18, 18, 9, 3 for r = 2, 3, 5, 7, this gives |E| ≥ 2¹⁸, 3¹⁸, 5⁹, 7³ respectively.
+   The order of r modulo 19 is 18, 18, 9, 3, 3, 18, 9, 18 for r = 2, 3, 5, 7, 11, 13, 17, 421. This gives |E| ≥ 2¹⁸, 3¹⁸, 5⁹, 7³, 11³, 13¹⁸, 17⁹, 421¹⁸ respectively.
 5. **Upper bounds on |E|.**
    - **r = 2.** Every non-identity element of E is an elation, with exactly 21 fixed points. By Burnside's lemma, E has 21 + 400/|E| orbits on points. So |E| divides 16.
    - **r = 7.** Every non-identity element of E fixes exactly one point (Lemma 3). The number of orbits is 1 + 420/|E|, so |E| ≤ 7.
    - **r = 3.** E fixes a point Q, since 421 ≡ 1 (mod 3). An element acting trivially on the 21 lines through Q is a perspectivity with centre Q, whose order divides 19 or 20, so it is not of order 3. Hence E embeds in a Sylow 3-subgroup of Sym(21), which has order 3⁹. So |E| ≤ 3⁹.
+   - **r = 11, 13, 17.** 421 is not divisible by r, so E fixes a point Q. An element acting trivially on the 21 lines through Q would be a perspectivity of order r, which divides neither 19 nor 20. So E embeds in a Sylow r-subgroup of Sym(21), of order r. So |E| ≤ r.
+   - **r = 421.** E acts faithfully on 421 points, so |E| ≤ 421.
    - **r = 5.** E fixes a point Q. The kernel of the action on the 21 lines through Q consists of elations with centre Q. A non-trivial such elation fixes only the lines through Q, so the kernel acts semiregularly on the 400 lines not through Q, and its 5-part is at most 25. The image lies in a Sylow 5-subgroup of Sym(21), of order 5⁴. So |E| ≤ 5⁶.
 6. **Conclusion.** In every case the upper bound in step 5 contradicts the lower bound in step 4. Hence K = 1. ∎
 
-**Corollary 7.** Let Π be a projective plane of order 20 that has a collineation of order 19. Then Aut Π ≅ Z₁₉, unless Aut Π contains a subgroup of type D19, B, A1 or A7 of Proposition 5.
+**Corollary 7.** Let Π be a projective plane of order 20 that has a collineation of order 19 of triangle type. Then Aut Π ≅ Z₁₉, unless Aut Π contains a subgroup of type D19, B, A1 or A7 of Proposition 5.
+
+**Remark.** With [K] (no homology of order 19), Corollary 7 holds for every collineation of order 19.
 
 ## 6. Status of the four remaining types (2026-12-18)
 

@@ -1,8 +1,7 @@
 # Collineations of order 19 of a projective plane of order 20
 
-**Main result (Theorem 6, Corollary 7).** Let Π be a projective plane of order 20 that has a collineation σ of order 19. Then:
+**Main result (Theorem 6, Corollary 7).** Let Π be a projective plane of order 20 that has a collineation σ of order 19 that fixes exactly a triangle (every collineation of order 19 does, by Kramer 1985). Then:
 
-- σ fixes exactly a triangle;
 - its centraliser is ⟨σ⟩;
 - the Sylow 19-subgroups of Aut Π have order 19;
 - if the normaliser of ⟨σ⟩ is ⟨σ⟩ itself, then **Aut Π ≅ Z₁₉**.
@@ -25,7 +24,7 @@ A7 has also been removed by two independent computer searches; that code will be
 
 This is a progress report. The goal is to remove all four types, which would prove: *if a plane of order 20 has a collineation of order 19, its full collineation group is Z₁₉.*
 
-> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. They use two computer results of the 1980s, Kramer (no homology of order 19) and Cigić (no collineation of order 17). We know those two papers only from their zbMATH reviews. The D19 result for n = 20 is by computer; our confidence is 98%.
+> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%.
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -57,6 +56,7 @@ Groups that are known not to occur:
 
 ## References
 
+- D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48.
 - E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007).
 - E. Kramer, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007); Rad JAZU 413 (1985) 31–37 (zbMATH 0591.51005).
 - Dž. Cigić, Rad (Sarajevo) 78 (1985) 45–51 (zbMATH 0576.51006).
