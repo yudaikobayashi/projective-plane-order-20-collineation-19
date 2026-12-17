@@ -19,9 +19,9 @@
 4. **Order 7** (Propositions 10, 11). An element σ of order 7 fixes exactly one point P and one line L, with P ∉ L.
    - C_G(σ) has no element of order 2 or 5.
    - Every element of order 19 in C_G(σ) is a homology with centre P and axis L.
-   - So |C_G(σ)| divides 3³ · 7 · 19, and 3³ · 7 if Π has no homology of order 19 (Kramer 1985).
+   - So |C_G(σ)| divides 3³ · 7 · 19. With Proposition H7 of [`homology19.md`](homology19.md) (computer; no homology of order 19 commutes with σ), C_G(σ) is Z₇ or Z₂₁: see Theorem 7 of [`order7.md`](order7.md).
 
-**Theorem S does not use** Kramer 1985, Cigić 1985 or Gordon 1994. Kramer is needed only for the type statement "every element of order 19 is of triangle type" (and for the last line of item 4).
+**Theorem S does not use** Kramer 1985, Cigić 1985 or Gordon 1994. Kramer is needed only for the type statement "every element of order 19 is of triangle type"
 
 ## Results used without proof
 
@@ -208,9 +208,9 @@ In particular there is no abelian Sylow 3-subgroup of order 27, and Syl₃ ∈ {
    - f(τ) ≥ 2: l is the only line with ≥ 2 points of Fix(τ), so it is σ-invariant: l = L. σ has no fixed point on L, so 7 | f(τ), and f(τ) = 21. Then τ is a perspectivity with axis L. Its centre is σ-fixed, hence P ∉ L: a homology of order 5 ∤ 19. Contradiction.
    - f(τ) = 1: the fixed point is σ-invariant, so it is P. By (F2) τ has one fixed line; it is σ-invariant, so it is L. A fixed point lies on ≡ 21 ≡ 1 (mod 5) fixed lines, so P ∈ L. Contradiction.
 3. **Order 19.** If τ is of triangle type, σ permutes the 3 vertices and, having order 7, fixes all three. But f(σ) = 1. So τ is a homology; its centre is σ-fixed (P) and its axis σ-fixed (L).
-4. By Theorem S.1, |C_G(σ)| divides 3³ · 7 · 19. With Kramer 1985 (no homology of order 19), it divides 3³ · 7.
+4. By Theorem S.1, |C_G(σ)| divides 3³ · 7 · 19. With Proposition H7 of [`homology19.md`](homology19.md), it is Z₇ or Z₂₁ (Step 1 of [`order7.md`](order7.md)).
 
-*Remark.* Elements of order 3 can lie in C_G(σ): either sharing the antiflag (P, L), or of Fano type with σ acting on the Fano subplane as a Singer cycle.
+*Remark.* Elements of order 3 in C_G(σ) share the antiflag (P, L): a Fano-type one would make σ fix its Fano subplane pointwise (Step 1 of [`order7.md`](order7.md)).
 
 ## 6. Sylow 19
 

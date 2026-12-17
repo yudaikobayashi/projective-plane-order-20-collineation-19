@@ -31,11 +31,21 @@ A7 has also been removed by two independent computer searches; that code will be
 
 This uses neither Kramer 1985, Cigić 1985 nor Gordon 1994.
 
-**Order 7** ([`notes/order7.md`](notes/order7.md), Theorem 7). If Π has a collineation τ of order 7, then either ⟨τ⟩ is normal in Aut Π and |Aut Π| divides 126, or Aut Π ≅ PSL(2,7) or A₇. In particular |Aut Π| ≤ 2520. This uses the classification of finite simple groups and, at one step, Kramer 1985 (no homology of order 19 commutes with τ). Confidence 92%.
+**Further structure of Aut Π** (for every plane Π of order 20):
+
+| result | note | method | confidence |
+|---|---|---|---|
+| **Order 7.** If Π has a collineation τ of order 7, then ⟨τ⟩ ⊴ Aut Π, Aut Π fixes the antiflag of τ, C(τ) is Z₇ or Z₂₁, and \|Aut Π\| divides 126. | [`order7.md`](notes/order7.md) | by hand + one computer result (H7 below); CFSG | 90% |
+| **No simple subgroups.** Aut Π contains no non-abelian simple group (A₅, PSL(2,7), PSL(2,8) and those containing them). | [`nonsolvable.md`](notes/nonsolvable.md) | by hand; CFSG; no computer, no Kramer | 93% |
+| **Non-solvable ⇒ SL(2,5).** If Aut Π is not solvable, it contains SL(2,5). | [`nonsolvable.md`](notes/nonsolvable.md) | by hand; CFSG; no computer, no Kramer | 90% |
+| **Homology of order 19.** If Π has one, ψ, then ⟨ψ⟩ ⊴ Aut Π, Aut Π fixes its centre and axis, and \|Aut Π\| divides 20520. | [`homology19.md`](notes/homology19.md) | normality by hand; the bound uses H7 | 90% |
+| **H7.** No homology of order 19 commutes with a collineation of order 7. | [`homology19.md`](notes/homology19.md), [`code/z133/`](code/z133/) | computer, two independent programs | 97% |
+
+None of these uses Kramer 1985; "CFSG" means the list of simple groups relies on the classification of finite simple groups.
 
 This is a progress report. The goal is to remove all four types, which would prove: *if a plane of order 20 has a collineation of order 19, its full collineation group is Z₁₉.*
 
-> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. Theorem S in [`notes/sylow.md`](notes/sylow.md) is by hand and uses only Ghinelli–Jungnickel, Hall's multiplier theorem and Baer's theorem on involutions; our confidence is 90% (per result in that note).
+> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The main results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. Theorem S in [`notes/sylow.md`](notes/sylow.md) is by hand and uses only Ghinelli–Jungnickel, Hall's multiplier theorem and Baer's theorem on involutions; our confidence is 90% (per result in that note). The confidence and dependencies of the other results are in the table above and in each note.
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -51,9 +61,9 @@ This is a progress report. The goal is to remove all four types, which would pro
 | 421 | excluded: no cyclic difference set (Gordon 1994); also by hand from Hall's multiplier theorem (Proposition 3 of [`sylow.md`](notes/sylow.md)) |
 | 23 and larger, 11, 13 | excluded: elementary (Lemma 1) |
 | 17 | excluded: Cigić 1985; also by hand (Theorem 4 of [`sylow.md`](notes/sylow.md)) |
-| 19, homology | excluded: Kramer 1985 |
+| 19, homology | excluded: Kramer 1985. Without it: ⟨ψ⟩ ⊴ Aut Π and \|Aut Π\| divides 20520; no element of order 7 commutes with ψ (computer) ([`homology19.md`](notes/homology19.md)) |
 | 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
-| 7 | open; Sylow 7-subgroup of order ≤ 7; if present, ⟨τ⟩ ⊴ Aut Π with |Aut Π| dividing 126, or Aut Π ≅ PSL(2,7), A₇ ([`order7.md`](notes/order7.md)) |
+| 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and \|Aut Π\| divides 126 ([`order7.md`](notes/order7.md)) |
 | 5 | open; Sylow 5-subgroup of order ≤ 5² |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+ |
 | 2 | open; Sylow 2-subgroup of order ≤ 2⁴; elations with a common axis (or centre) form a 2-group of order ≤ 4 |
@@ -67,7 +77,10 @@ Groups that are known not to occur:
 - [`notes/order19_normalizer.md`](notes/order19_normalizer.md): the proofs (Lemmas 1–3, Propositions 4–5, Theorem 6) and the status of the four remaining types.
 - [`notes/d19.md`](notes/d19.md): Theorem D with proof, the reduction of D19 to a finite problem, and the computer result with controls.
 - [`notes/sylow.md`](notes/sylow.md): Theorem S (Sylow subgroups of Aut Π for every plane of order 20, no collineation of order 17) with proofs by hand, the results used, controls and confidence.
-- [`notes/order7.md`](notes/order7.md): Theorem 7 (Aut Π when there is a collineation of order 7), the list of possible simple groups, and what it depends on.
+- [`notes/order7.md`](notes/order7.md): Theorem 7 (Aut Π when there is a collineation of order 7), Lemma S3, no PSL(2,7), and the list of possible simple groups (CFSG).
+- [`notes/nonsolvable.md`](notes/nonsolvable.md): no non-abelian simple subgroups; a non-solvable Aut Π contains SL(2,5).
+- [`notes/homology19.md`](notes/homology19.md): Theorem 19h (a homology of order 19 is normal) and Proposition H7 (the Z₁₉ × Z₇ search).
+- [`code/z133/`](code/z133/): the two programs for H7, the plane checker, commands and expected output.
 - [`code/d19/`](code/d19/): the D19 programs, the certificate, and how to run them.
 
 ## References

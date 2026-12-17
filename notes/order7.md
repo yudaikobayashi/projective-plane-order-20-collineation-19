@@ -1,81 +1,113 @@
 # Collineations of order 7 of a projective plane of order 20
 
-Π is a projective plane of order 20 and G = Aut Π. We use the results of [`sylow.md`](sylow.md) (Theorem S and its lemmas). All proofs are by hand, except that the list of simple groups in §4 depends on the classification of finite simple groups (CFSG).
+Π is a projective plane of order 20 and G = Aut Π. We use the results of [`sylow.md`](sylow.md) (Theorem S and its lemmas) and Proposition H7 of [`homology19.md`](homology19.md).
 
 ## Main theorem
 
-**Theorem 7.** Suppose Π has a collineation τ of order 7, with fixed antiflag (P, L) (Lemma 2 of [`sylow.md`](sylow.md)). Then one of the following holds.
+**Theorem 7.** Suppose Π has a collineation τ of order 7, with fixed antiflag (P, L) (Lemma 2 of [`sylow.md`](sylow.md)). Then:
 
-- **(I)** ⟨τ⟩ is normal in G. G fixes P and L, and |G| divides 126 = 2 · 3² · 7. Moreover C_G(τ) is Z₇ or Z₂₁, G/C_G(τ) embeds in Z₆, and the Sylow 3-subgroup of G is elementary abelian.
-- **(II)** G ≅ PSL(2, 7) (order 168) or G ≅ A₇ (order 2520).
+- ⟨τ⟩ is normal in G, and G fixes P and L;
+- C_G(τ) is Z₇ or Z₂₁, and G/C_G(τ) embeds in Aut(Z₇) ≅ Z₆;
+- |G| divides 126 = 2 · 3² · 7, and the Sylow 3-subgroup of G is elementary abelian.
 
-In particular |Aut Π| ≤ 2520. If moreover N_G(⟨τ⟩) = C_G(τ), then Aut Π ≅ Z₇ or Z₂₁.
+In particular G is solvable, and if N_G(⟨τ⟩) = C_G(τ), then G ≅ Z₇ or Z₂₁.
+
+Along the way: **G has no subgroup isomorphic to PSL(2, 7) or A₇** (Proposition 19; by hand, no computation).
 
 **Dependence.**
-- **One step uses Kramer 1985** (no homology of order 19; computer proof, known to us only from its zbMATH review): that no element of order 19 commutes with τ (Step 1, used in Step 2 for p = 19). Without it, a homology of order 19 with centre P and axis L commuting with τ is not excluded.
-- The list of simple groups in §4 depends on **CFSG**.
-- Otherwise only [`sylow.md`](sylow.md) is used: Theorem S.1 (primes and Sylow bounds), Lemma 13 and Theorem 14 Step 1, Proposition 11.
+- **One computer result:** Proposition H7 of [`homology19.md`](homology19.md), *no homology of order 19 commutes with a collineation of order 7*. It was found by two independently written programs ([`../code/z133/`](../code/z133/)); our confidence in it is 97%. It replaces Kramer 1985 (no homology of order 19 at all, by computer, known to us only from its zbMATH review), which is no longer used.
+- The list of simple groups (Lemma 16, §5) depends on the **classification of finite simple groups (CFSG)**.
+- Otherwise only [`sylow.md`](sylow.md): Theorem S.1, Lemma 2, Lemma 13, Theorem 14 Step 1, Proposition 11.
 
-**Confidence: 92%** (our own estimate after an independent re-derivation; not peer reviewed).
+**Confidence: 90%** for Theorem 7 (our own estimate after independent re-derivations; not peer reviewed). Lemma 18: 97%. Proposition 19: 95%.
 
 ## 1. The centraliser of τ
 
-**Step 1.** C_G(τ) is Z₇ or Z₂₁ (using Kramer 1985 for order 19).
+**Step 1.** C_G(τ) is Z₇ or Z₂₁.
 
 *Proof.*
 - Every element of C_G(τ) fixes P and L (the only fixed point and fixed line of τ).
 - C_G(τ) has no element of order 2 or 5 (Proposition 11 of [`sylow.md`](sylow.md)).
-- An element of order 19 in C_G(τ) is a homology with centre P and axis L (Proposition 11). **Kramer 1985 excludes it.**
+- An element of order 19 in C_G(τ) would be a homology with centre P and axis L (Proposition 11). **Proposition H7 excludes it.**
 - No other prime divides |G| (Theorem S.1).
 - **Order 3.** Let ρ ∈ C_G(τ) have order 3. If ρ is of Fano type, then P ∈ F = Fix(ρ), and τ acts on F as an element of PGL(3, 2) fixing P. An element of order 7 of PGL(3, 2) fixes no point of F, so τ acts trivially on F and fixes 7 points. But f(τ) = 1. So **ρ is of antiflag type, with antiflag (P, L).**
 - **Sylow 3.** Let A be a Sylow 3-subgroup of C_G(τ). Every non-trivial element of A has a power of order 3 in C_G(τ), which fixes no point of L. So A is semiregular on the 21 points of L, and |A| ≤ 3.
 - The Sylow 7-subgroup has order 7 (Theorem S.1). So |C_G(τ)| ∈ {7, 21}. τ is central in C_G(τ) and C_G(τ)/⟨τ⟩ is cyclic, so C_G(τ) is abelian: Z₇ or Z₂₁. ∎
 
-## 2. The largest normal subgroup of order prime to 7
+## 2. Commuting elations, and Lemma S3
+
+**Lemma 17 (commuting elations).** Let t₁, t₂ be commuting involutions (elations) with centres C₁, C₂ and axes a₁, a₂. Then a₁ = a₂ or C₁ = C₂. Consequently a Klein four-group V = {1, t₁, t₂, t₃} of G is of one of three types:
+- **(K)** common axis, three distinct centres;
+- **(K′)** common centre, three distinct axes;
+- **(Z)** common centre and common axis.
+
+*Proof.*
+- t₂ fixes C₁, so C₁ ∈ a₂. t₁ fixes C₂, so C₂ ∈ a₁. Also C₁ ∈ a₁, C₂ ∈ a₂.
+- If C₁ ≠ C₂, then a₁ and a₂ both contain C₁ and C₂, so a₁ = a₂.
+- For V: the elations with axis a (with 1) form a group, and so do those with centre C. If t₁, t₂ have axis a and centres C₁ ≠ C₂, then t₃ = t₁t₂ has axis a, and its centre is neither C₁ (else t₂ = t₁t₃ has centre C₁) nor C₂. This is (K). Dually (K′). If t₁, t₂ share centre and axis, so does t₃: (Z). ∎
+
+**Lemma 18 (Lemma S3).** An involution t does not invert an element ρ of order 3 of Fano type (tρt = ρ⁻¹ is impossible).
+
+*Proof.*
+- t normalises ⟨ρ⟩, so it preserves the Fano subplane F = Fix(ρ).
+- t is an elation; its fixed points are collinear and F contains a quadrangle, so t acts on F as an involution of PGL(3, 2). Such an involution is an elation of F: it fixes the 3 lines of F through a point z ∈ F.
+- These are 3 distinct lines of Π fixed by t, so they pass through the centre c of t. Hence z = c, c ∈ F, and ρ fixes c.
+- Put t′ = ρtρ⁻¹, an elation with centre ρ(c) = c. From tρt = ρ⁻¹: t′ = tρ ≠ t and tt′ = ρ.
+- The elations with centre c fix every line through c, so ρ = tt′ fixes all 21 lines through c. But a Fano-type element fixes exactly 3 lines through each of its fixed points. Contradiction. ∎
+
+*Control.* In PG(2, 8) the elements of order 3 of Fano type are the field automorphisms. A computation over the 657 elations of PG(2, 8) found none inverting the Frobenius map x ↦ x², and the 21 commuting with it have their centres in its fixed PG(2, 2). (They are not inverted by anything: φ and φ⁻¹ lie in different cosets of PGL(3, 8) in PΓL(3, 8).)
+
+## 3. No PSL(2, 7)
+
+**Proposition 19.** G has no subgroup isomorphic to PSL(2, 7). Hence none isomorphic to A₇ (which contains PSL(2, 7)).
+
+*Proof.* Let H ≅ PSL(2, 7), H ≤ G. We use standard facts on PSL(2, 7): its maximal subgroups are S₄ (two classes) and F₂₁ = Z₇ ⋊ Z₃; the centraliser of an involution is D₈, which contains exactly two Klein four-groups; the normaliser of a subgroup of order 3 is S₃; an element of order 3 normalises exactly 2 of the 8 Sylow 7-subgroups (it fixes 2 points of PG(1, 7)).
+
+Let τ ∈ H have order 7, with fixed point P. N_H(⟨τ⟩) ≅ F₂₁ preserves Fix(τ) = {P}, so H_P ⊇ F₂₁, and H_P = F₂₁ or H.
+
+**Case H_P = H.** Every involution of H fixes P, so its axis passes through P.
+- Let z be an involution and D = C_H(z) ≅ D₈. Apply Theorem 14 Step 1 of [`sylow.md`](sylow.md) to D (z is central): every involution of D lies in K = D ∩ E(ℓ_z) or K′ (elations of D with centre C_z), and |K|, |K′| ≤ 4 (Lemma 13).
+- Each Klein group V_i = ⟨z, a⟩ of D (a non-central) lies in K or in K′, whichever contains a. The two Klein groups generate D (order 8 > 4), so they are not in the same one. So one Klein group is K and the other is K′, and neither lies in both (else the other would share its K or K′). By Lemma 17, one has type (K) and the other type (K′).
+- Apply this to D_a = C_H(a) for each involution a: some Klein group of D_a containing a has type (K′), with common centre c_a = centre of a, and three distinct axes. These three axes pass through c_a and through P, so c_a = P.
+- So every involution has centre P. But the Klein group of type (K) in D has three distinct centres. Contradiction.
+
+**Case H_P = F₂₁.** The 8 Sylow 7-subgroups ⟨τ_x⟩ have fixed points P_x with stabiliser N_H(⟨τ_x⟩), so the P_x are distinct.
+- An element ρ of order 3 normalises two of them, so it fixes P_x ≠ P_y. By Lemma 2 of [`sylow.md`](sylow.md), ρ is of Fano type.
+- N_H(⟨ρ⟩) ≅ S₃, so an involution of H inverts ρ. This contradicts Lemma 18. ∎
+
+## 4. Proof of Theorem 7
 
 **Step 2.** Let O be the largest normal subgroup of G of order prime to 7. Then O = 1, or O = ⟨σ⟩ ≅ Z₃ with σ of antiflag type (P, L) commuting with τ.
 
 *Proof.*
 - For each prime p, the number of Sylow p-subgroups of O divides |O|, so it is prime to 7. Hence τ normalises a Sylow p-subgroup S_p of O.
-- ⟨τ⟩ acts on S_p ∖ C_{S_p}(τ) with orbits of length 7, so **|S_p| ≡ |C_{S_p}(τ)| (mod 7)**. Also C_{S_p}(τ) ≤ C_G(τ), which is Z₇ or Z₂₁ (Step 1).
+- ⟨τ⟩ acts on S_p ∖ C_{S_p}(τ) with orbits of length 7, so **|S_p| ≡ |C_{S_p}(τ)| (mod 7)**. Also C_{S_p}(τ) ≤ C_G(τ) (Step 1).
 - **p = 2.** C_{S_2}(τ) = 1, so |S_2| ≡ 1 (mod 7). As |S_2| ≤ 16 (Theorem 14), |S_2| ∈ {1, 8}.
-  - If |S_2| = 8, its 7 non-identity elements form one ⟨τ⟩-orbit, so they all have the same order. So S_2 ≅ Z₂³ has 7 involutions.
-  - But **a 2-subgroup of G has at most 5 involutions**: by Theorem 14 Step 1 every involution lies in K or K′, by Lemma 13 |K|, |K′| ≤ 4, and both contain z. So there are at most 3 + 3 − 1 = 5. Contradiction. So S_2 = 1.
-- **p = 5.** C_{S_5}(τ) = 1, and 5 ≡ 5, 25 ≡ 4 (mod 7). As |S_5| ≤ 25 (Theorem 15), S_5 = 1.
-- **p = 19.** C_{S_19}(τ) = 1 (Step 1, using Kramer), and 19 ≡ 5 (mod 7). As |S_19| ≤ 19, S_19 = 1.
+  - If |S_2| = 8, its 7 non-identity elements form one ⟨τ⟩-orbit, so they all have the same order, and S_2 ≅ Z₂³ has 7 involutions.
+  - But **a 2-subgroup of G has at most 5 involutions**: by Theorem 14 Step 1 every involution lies in K or K′, by Lemma 13 |K|, |K′| ≤ 4, and both contain z. So there are at most 3 + 3 − 1 = 5. Contradiction.
+- **p = 5.** C_{S_5}(τ) = 1, and 5 ≡ 5, 25 ≡ 4 (mod 7). As |S_5| ≤ 25, S_5 = 1.
+- **p = 19.** C_{S_19}(τ) = 1 (Step 1), and 19 ≡ 5 (mod 7). As |S_19| ≤ 19, S_19 = 1.
 - **p = 3.** |C_{S_3}(τ)| ≤ 3, and 3^b ≡ 1, 3, 2, 6 (mod 7) for b = 0, 1, 2, 3. As |S_3| ≤ 27, either S_3 = 1, or |S_3| = 3 and τ centralises S_3.
 - No other prime divides |G|. So O = 1 or O = ⟨σ⟩ ≅ Z₃ commuting with τ, and σ has antiflag (P, L) by Step 1. ∎
 
-## 3. The two cases
+**Step 3.** Put Ḡ = G/O. Ḡ has no non-trivial normal subgroup of order prime to 7. So a minimal normal subgroup N̄ of Ḡ has order divisible by 7, and is characteristically simple:
+- elementary abelian, hence of order 7 (the Sylow 7-subgroup has order 7); or
+- T^k with T non-abelian simple; 7^k divides |G|, so k = 1, and 7 | |T|, |T| divides |G|.
 
-Put Ḡ = G/O. Then Ḡ has no non-trivial normal subgroup of order prime to 7 (its preimage would be one in G, larger than O). So every minimal normal subgroup N̄ of Ḡ has order divisible by 7. N̄ is characteristically simple, so:
-- N̄ is elementary abelian, hence of order 7 (the Sylow 7-subgroup has order 7); or
-- N̄ ≅ T^k with T non-abelian simple; 7^k divides |G|, so k = 1, and 7 | |T|, |T| divides |G|.
+**Case N̄ ≅ T non-abelian simple: impossible.**
+- By Lemma 16, T ∈ {PSL(2, 7), PSL(2, 8), A₇}.
+- **O = 1.** Suppose O = ⟨σ⟩ ≅ Z₃. C_G(σ) has index ≤ 2 in G (Aut Z₃ ≅ Z₂). Its image in Ḡ meets T in a subgroup of index ≤ 2, which is T. So the preimage of T, which has even order, lies in C_G(σ)O = C_G(σ). Take an involution ι there: an elation commuting with σ. σ fixes the centre and the axis of ι; its only fixed point is P and its only fixed line is L, so the centre is P and the axis is L. But the centre lies on the axis, and P ∉ L. Contradiction.
+- So T is a subgroup of G. PSL(2, 8) has a Sylow 2-subgroup Z₂³ with 7 > 5 involutions (Step 2). PSL(2, 7) and A₇ are excluded by Proposition 19. Contradiction.
 
-**Case N̄ ≅ Z₇: (I).**
+**Case N̄ ≅ Z₇.**
 - Its preimage M is normal in G and contains a Sylow 7-subgroup; replacing τ by a conjugate, M = O⟨τ⟩.
 - O is 1 or centralised by τ (Step 2), so M = O × ⟨τ⟩ is abelian. ⟨τ⟩ is its Sylow 7-subgroup, characteristic in M ⊴ G. So **⟨τ⟩ ⊴ G**.
 - G permutes Fix(τ), so it fixes P and L.
 - G/C_G(τ) embeds in Aut(Z₇) ≅ Z₆, and |C_G(τ)| divides 21 (Step 1). So |G| divides 126.
 - **Sylow 3 is elementary abelian.** Let g be a 3-element of G. Its image in Z₆ has order ≤ 3, so g³ ∈ C_G(τ). If g had order 9, then g³ would have antiflag (P, L) (Step 1). Every non-trivial subgroup of ⟨g⟩ contains ⟨g³⟩, which fixes no point of L, so ⟨g⟩ would be semiregular on the 21 points of L. But 9 ∤ 21. So the Sylow 3-subgroup (order ≤ 9) has exponent 3.
-- If N_G(⟨τ⟩) = C_G(τ), then G = C_G(τ), which is Z₇ or Z₂₁.
+- |G| divides 126 and 4 ∤ 126, so G is solvable (a non-abelian simple section would have order divisible by 4). If N_G(⟨τ⟩) = C_G(τ), then G = C_G(τ). ∎
 
-**Case N̄ ≅ T non-abelian simple: (II).**
-- **Ḡ embeds in Aut T.** C_Ḡ(T) is normal in Ḡ and meets T trivially (Z(T) = 1). 7 divides |T| and 7² ∤ |G|, so 7 ∤ |C_Ḡ(T)|. So C_Ḡ(T) contains no minimal normal subgroup of Ḡ, hence C_Ḡ(T) = 1.
-- By §4, T ∈ {PSL(2, 7), PSL(2, 8), A₇}.
-- O has odd order, so G and Ḡ have isomorphic Sylow 2-subgroups, with at most 5 involutions (Step 2).
-  - PSL(2, 8) and PΓL(2, 8): Sylow 2-subgroup Z₂³, 7 involutions. Excluded.
-  - PGL(2, 7) = Aut PSL(2, 7): Sylow 2-subgroup D₁₆, 9 involutions. Excluded.
-  - S₇ = Aut A₇: Sylow 2-subgroup D₈ × Z₂, 11 involutions. Excluded.
-  - So Ḡ = T ∈ {PSL(2, 7), A₇} (Sylow 2-subgroup D₈, 5 involutions).
-- **O = 1.** Suppose O = ⟨σ⟩ ≅ Z₃.
-  - C_G(σ) has index ≤ 2 in G (Aut Z₃ ≅ Z₂), contains O, and its image is normal of index ≤ 2 in the simple group T, hence all of T. So C_G(σ) = G: σ is central.
-  - |T| is even, so G has an involution ι, an elation. σ commutes with ι, so it fixes the centre and the axis of ι. The only fixed point of σ is P and its only fixed line is L, so the centre is P and the axis is L. But the centre lies on the axis, and P ∉ L. Contradiction.
-- So G = T ≅ PSL(2, 7) or A₇. ∎
-
-*Remark on (II).* We have not excluded (II). Its picture is that of PSL(3, 2) = PSL(2, 7) acting on a Fano subplane, with τ a Singer cycle of it, as inside PG(2, 8). Counting arguments give no contradiction.
-
-## 4. Simple groups whose order divides |G|
+## 5. Simple groups whose order divides |G|
 
 By Theorem S.1, |T| divides 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400.
 
@@ -96,5 +128,4 @@ We also generated the list by computer from the standard order formulas of all f
 
 ## References
 
-- E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007).
-- Finite simple groups: the classification (CFSG) and the standard order formulas; for automorphism groups and Sylow 2-subgroups of PSL(2, 7), PSL(2, 8), A₇, see the ATLAS of Finite Groups (Conway et al., 1985).
+- Finite simple groups: the classification (CFSG) and the standard order formulas; for subgroups, automorphism groups and Sylow 2-subgroups of PSL(2, 7), PSL(2, 8), A₇, see the ATLAS of Finite Groups (Conway et al., 1985).
