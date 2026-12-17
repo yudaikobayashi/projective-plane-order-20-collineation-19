@@ -17,7 +17,7 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 | 7 divides \|G\| | 126 | Theorem 7 of [`order7.md`](order7.md) |
 | an element of order 19 of triangle type | 171 = 19 · 9 (and \|G\| = 19 unless type B or A1 of [`order19_normalizer.md`](order19_normalizer.md) occurs) | Proposition 5 below |
 | a homology of order 19 | 760 = 2³ · 5 · 19 or 1368 = 2³ · 3² · 19 | Proposition 6 below |
-| otherwise, a {2, 3}-group | 48, 72 or 108 | Theorem 3 below |
+| otherwise, a {2, 3}-group | order ≤ 36, or one of two groups of order 48, or one group of order 108 | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md) |
 | otherwise, a {2, 5}-group | 400; the Sylow 5-subgroup is normal | Theorem 4 below |
 
 In particular **|Aut Π| ≤ 400**, unless Π has a homology of order 19; then |Aut Π| ≤ 1368. (Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this.) This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md).
@@ -29,7 +29,7 @@ In particular **|Aut Π| ≤ 400**, unless Π has a homology of order 19; then |
 | Theorem A | 90% | N2 (CFSG, Sylow bounds, GJ 2003), Theorem SL. No computer, no Kramer |
 | Proposition 1 (no element of order 15) | 97% | Lemma 2 of sylow.md |
 | Proposition 2 (Z₅²), Theorem G3 | 95%, 93% | by hand |
-| Theorem 3 ({2, 3}-groups) | 92% | Sylow 3 shapes, Lemma 18 (S3) |
+| Theorem 3 ({2, 3}-groups) | 92% (refinement 9.4: 90%) | Sylow 3 shapes, Lemma 18 (S3); refinement: Theorem 9 of parity.md (no D₈) |
 | Theorem 4 ({2, 5}-groups) | 95% | Theorem 14 (≤ 5 involutions) |
 | Proposition 5 (triangle type) | 90% | Theorem 6 of order19_normalizer.md, Theorem D (d19.md, includes a computer result) |
 | Proposition 6 (homology) | 93% | Theorem 19h, which uses Proposition H7 (computer) for the bound |
@@ -83,7 +83,7 @@ Facts used:
   *Proof.* Burnside on the 421 points: (421 + 7k + (8 − k))/9 is an integer, where k is the number of Fano-type elements; so k ≡ 2 (mod 3), and k ∈ {2, 8} (k is even). For k = 8: if σ₂ acts trivially on F₁ then F₂ = F₁ (α); otherwise its only fixed point in F₁ is common to all (β). For k = 2: (γ).
 - In 3^{1+2}_+ (Theorem 9 of [`sylow.md`](sylow.md)) the four subgroups Z₃² are: one of type α (T), one of type γ, two of type β.
 
-**Theorem 3.** Let H ≤ G be a {2, 3}-group. Then |H| divides 48, 72 or 108. More precisely, with M = O₃(H) and D = O₂(H):
+**Theorem 3.** Let H ≤ G be a {2, 3}-group. Then |H| divides 48, 72 or 108. (Corollary 9.4 of [`parity.md`](parity.md) sharpens this, using that there is no D₈: |H| ≤ 36, or H is one of two groups of order 48 or one group of order 108.) More precisely, with M = O₃(H) and D = O₂(H):
 
 | M | conclusion |
 |---|---|

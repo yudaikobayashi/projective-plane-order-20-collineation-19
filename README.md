@@ -2,7 +2,7 @@
 
 **Main result.** Let Π be a projective plane of order 20 (whether one exists is open). Then **Aut Π is solvable**, and **|Aut Π| ≤ 400**, unless Π has a homology of order 19, in which case |Aut Π| ≤ 1368. ([`notes/solvable.md`](notes/solvable.md), Theorems A and B.)
 
-More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it), 171 (order 19, triangle type), 760 or 1368 (order 19, homology), 48, 72 or 108 ({2,3}-group), or 400 ({2,5}-group, normal Sylow 5-subgroup).
+More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it), 171 (order 19, triangle type), 760 or 1368 (order 19, homology), at most 36, 48 or 108 ({2,3}-group: order ≤ 36, two groups of order 48, one of order 108), or 400 ({2,5}-group, normal Sylow 5-subgroup).
 
 | ingredient | where | method | confidence |
 |---|---|---|---|
@@ -14,6 +14,7 @@ More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it), 171
 | homology of order 19 is normal; \|Aut Π\| divides 20520 | [`homology19.md`](notes/homology19.md) | by hand; the bound uses H7 | 90% |
 | H7: no homology of order 19 commutes with an element of order 7 | [`homology19.md`](notes/homology19.md), [`code/z133/`](code/z133/) | computer, two independent programs | 97% |
 | order 19 triangle type: no inverting involution (D19) | [`d19.md`](notes/d19.md), [`code/d19/`](code/d19/) | Theorem D by hand + computer | 98% |
+| no D₈ (all n ≡ 4 mod 8, non-square), via the parity of the number of orbits; at most 3 involutions in a 2-group | [`parity.md`](notes/parity.md) | by hand | 96% (n = 20) |
 | {2,3}-, {2,5}-groups, no element of order 15, bound ≤ 400 / 1368 | [`solvable.md`](notes/solvable.md) | by hand | 88% (Theorem B as a whole) |
 
 **What the results rely on.** Published results: Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read by us); Hall's first multiplier theorem (order 421); Baer's theorem on involutions; Bruck's bound m² ≤ n for subplanes; the classification of finite simple groups (CFSG: the list of simple groups whose order divides 2⁴·3³·5²·7·19), with standard facts on small groups (subgroups, Schur multipliers, the stability-group theorem). Computer results: H7 (only for the order-7 case and the bound 20520) and the D19 search (only for the triangle-type case). Kramer 1985, Cigić 1985 and Gordon 1994 are not used.
@@ -86,7 +87,7 @@ This is a progress report. The goal is to remove all four types, which would pro
 | 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and \|Aut Π\| divides 126 ([`order7.md`](notes/order7.md)) |
 | 5 | open; Sylow 5-subgroup of order ≤ 5² |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+ |
-| 2 | open; Sylow 2-subgroup of order ≤ 2⁴; elations with a common axis (or centre) form a 2-group of order ≤ 4 |
+| 2 | open; Sylow 2-subgroup of order ≤ 2⁴ with at most 3 involutions; no D₈ ([`parity.md`](notes/parity.md)) |
 
 Groups that are known not to occur:
 - the Frobenius group of order 42 (Janko–van Trung 1980);
@@ -101,6 +102,7 @@ Groups that are known not to occur:
 - [`notes/nonsolvable.md`](notes/nonsolvable.md): no non-abelian simple subgroups; a non-solvable Aut Π contains SL(2,5).
 - [`notes/sl25.md`](notes/sl25.md): no SL(2,5) (Theorem SL) and its general form SL′ (a mod p argument on orbit matrices), with computer checks and controls PG(2,5), (2,9), (2,11), (2,19), (2,29).
 - [`notes/solvable.md`](notes/solvable.md): Aut Π is solvable (Theorem A), the orders that remain (Theorem B), Z₅² (Proposition 2) and its general form G3.
+- [`notes/parity.md`](notes/parity.md): Lemma P (the orbit-matrix determinant; if a prime dividing n to an odd power does not divide |G|, the number of orbits is odd), Theorem 9 (no D₈ when n ≡ 4 mod 8 is not a square), corollaries for n = 20 and the {2,3}-groups.
 - [`code/sl25/`](code/sl25/): the orbit-matrix programs and inputs for SL(2,5), with expected output.
 - [`notes/homology19.md`](notes/homology19.md): Theorem 19h (a homology of order 19 is normal) and Proposition H7 (the Z₁₉ × Z₇ search).
 - [`code/z133/`](code/z133/): the two programs for H7, the plane checker, commands and expected output.
