@@ -1,8 +1,8 @@
 # Collineations of order 19 of a projective plane of order 20
 
-**Main result.** Let Π be a projective plane of order 20 (whether one exists is open). Then **Aut Π is solvable**, and **|Aut Π| ≤ 400**, unless Π has a homology of order 19, in which case |Aut Π| ≤ 1368. ([`notes/solvable.md`](notes/solvable.md), Theorems A and B.)
+**Main result.** Let Π be a projective plane of order 20 (whether one exists is open). Then **Aut Π is solvable**, and **|Aut Π| ≤ 200**, unless Π has a homology of order 19, in which case |Aut Π| ≤ 1368. ([`notes/solvable.md`](notes/solvable.md), Theorems A and B; [`notes/order400.md`](notes/order400.md), Theorem 12.) Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this, but if one accepts it, |Aut Π| ≤ 200 for every plane of order 20.
 
-More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it; order 126 only for (Z₇ × Z₃) ⋊ Z₆), 171 (order 19, triangle type), 760 or 1368 (order 19, homology), at most 48 ({2,3}-group: order ≤ 36, or 2O or (Z₄ × Z₄) ⋊ Z₃ of order 48; there is no Z₃ × Z₂²), or 400 ({2,5}-group, normal Sylow 5-subgroup).
+More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it; order 126 only for (Z₇ × Z₃) ⋊ Z₆), 171 (order 19, triangle type), 760 or 1368 (order 19, homology), at most 48 ({2,3}-group: order ≤ 36, or 2O or (Z₄ × Z₄) ⋊ Z₃ of order 48; there is no Z₃ × Z₂²), or 400 but is not 400 ({2,5}-group, normal Sylow 5-subgroup; **there is no subgroup of order 400**, so the order is ≤ 200).
 
 | ingredient | where | method | confidence |
 |---|---|---|---|
@@ -17,8 +17,9 @@ More precisely, 15 ∤ |Aut Π|, and |Aut Π| divides 126 (if 7 divides it; orde
 | no D₈ (all n ≡ 4 mod 8, non-square), via the parity of the number of orbits; at most 3 involutions in a 2-group | [`parity.md`](notes/parity.md) | by hand | 96% (n = 20) |
 | parity of character multiplicities (Lemma Q\*); no Z₃ × Z₂²; {2,3}-groups of order ≤ 48; order 126 only for (Z₇ × Z₃) ⋊ Z₆ | [`charparity.md`](notes/charparity.md) | by hand (computer controls) | 95% (Q\*, Theorem 11), 93% (corollaries) |
 | {2,3}-, {2,5}-groups, no element of order 15, bound ≤ 400 / 1368 | [`solvable.md`](notes/solvable.md) | by hand | 88% (Theorem B as a whole) |
+| no subgroup of order 400 (bound ≤ 400 → ≤ 200): if 25 divides \|H\| for a {2,5}-group H, all involutions are (c, l)-elations and H is semiregular off l; for \|H\| = 400 the (20, 20, 20, 1) relative difference set has a contradiction in every case (396 cases) | [`order400.md`](notes/order400.md), [`code/order400/`](code/order400/) | by hand + computer, two independent programs | 95% |
 
-**What the results rely on.** Published results: Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read by us); Hall's first multiplier theorem (order 421); Baer's theorem on involutions; Bruck's bound m² ≤ n for subplanes; the classification of finite simple groups (CFSG: the list of simple groups whose order divides 2⁴·3³·5²·7·19), with standard facts on small groups (subgroups, Schur multipliers, the stability-group theorem). Computer results: H7 (only for the order-7 case and the bound 20520) and the D19 search (only for the triangle-type case). Kramer 1985, Cigić 1985 and Gordon 1994 are not used.
+**What the results rely on.** Published results: Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read by us); Hall's first multiplier theorem (order 421); Baer's theorem on involutions; Bruck's bound m² ≤ n for subplanes; the classification of finite simple groups (CFSG: the list of simple groups whose order divides 2⁴·3³·5²·7·19), with standard facts on small groups (subgroups, Schur multipliers, the stability-group theorem). Computer results: H7 (only for the order-7 case and the bound 20520), the D19 search (only for the triangle-type case) and the order-400 search (only for the bound 200 instead of 400). Kramer 1985, Cigić 1985 and Gordon 1994 are not used.
 
 The rest of this page is the earlier part of the project: collineations of order 19.
 
@@ -86,7 +87,7 @@ This is a progress report. The goal is to remove all four types, which would pro
 | 19, homology | excluded: Kramer 1985. Without it: ⟨ψ⟩ ⊴ Aut Π and \|Aut Π\| divides 20520; no element of order 7 commutes with ψ (computer) ([`homology19.md`](notes/homology19.md)) |
 | 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
 | 7 | open; if present, ⟨τ⟩ ⊴ Aut Π and \|Aut Π\| divides 126 ([`order7.md`](notes/order7.md)) |
-| 5 | open; Sylow 5-subgroup of order ≤ 5² |
+| 5 | open; Sylow 5-subgroup of order ≤ 5²; no subgroup of order 400 ([`order400.md`](notes/order400.md)) |
 | 3 | open; Sylow 3-subgroup is 1, Z₃, Z₉, Z₃² or 3^{1+2}_+; no Z₃ × Z₂² ([`charparity.md`](notes/charparity.md)) |
 | 2 | open; Sylow 2-subgroup of order ≤ 2⁴ with at most 3 involutions; no D₈ ([`parity.md`](notes/parity.md)) |
 
@@ -104,11 +105,13 @@ Groups that are known not to occur:
 - [`notes/sl25.md`](notes/sl25.md): no SL(2,5) (Theorem SL) and its general form SL′ (a mod p argument on orbit matrices), with computer checks and controls PG(2,5), (2,9), (2,11), (2,19), (2,29).
 - [`notes/solvable.md`](notes/solvable.md): Aut Π is solvable (Theorem A), the orders that remain (Theorem B), Z₅² (Proposition 2) and its general form G3.
 - [`notes/parity.md`](notes/parity.md): Lemma P (the orbit-matrix determinant; if a prime dividing n to an odd power does not divide |G|, the number of orbits is odd), Theorem 9 (no D₈ when n ≡ 4 mod 8 is not a square), corollaries for n = 20 and the {2,3}-groups.
+- [`notes/order400.md`](notes/order400.md): Lemma 12.1 (if 25 divides the order of a {2,5}-group, its involutions are elations with the fixed centre and axis, and it is semiregular off the axis) and Theorem 12 (no subgroup of order 400), with the computation, an independent re-computation and controls.
 - [`notes/charparity.md`](notes/charparity.md): Lemma Q\* (if a prime p divides n to an odd power and p ∤ |G|, an irreducible character of orthogonal type, or complex and p-adically self-conjugate, has even multiplicity in the point permutation character), Theorem 11 (no Z₃ × Z₂² for n = 20), corollaries ({2,3}-groups of order ≤ 48, the group of order 126), with controls.
 - [`code/sl25/`](code/sl25/): the orbit-matrix programs and inputs for SL(2,5), with expected output.
 - [`notes/homology19.md`](notes/homology19.md): Theorem 19h (a homology of order 19 is normal) and Proposition H7 (the Z₁₉ × Z₇ search).
 - [`code/z133/`](code/z133/): the two programs for H7, the plane checker, commands and expected output.
 - [`code/d19/`](code/d19/): the D19 programs, the certificate, and how to run them.
+- [`code/order400/`](code/order400/): the programs and logs for Theorem 12, and (in `independent/`) the independent re-computation.
 
 ## References
 
@@ -120,6 +123,7 @@ Groups that are known not to occur:
 - M. Hall Jr., Cyclic projective planes, Duke Math. J. 14 (1947) 1079–1090.
 - R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.
 - D. M. Gordon, The prime power conjecture is true for n < 2,000,000, Electron. J. Combin. 1 (1994) #R6.
+- P. Dembowski, F. Piper, Quasiregular collineation groups of finite projective planes, Math. Z. 99 (1967) 53–75.
 
 ## License
 

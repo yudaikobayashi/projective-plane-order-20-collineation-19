@@ -1,6 +1,6 @@
 # The collineation group of a plane of order 20 is solvable
 
-Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), [`homology19.md`](homology19.md) and [`order19_normalizer.md`](order19_normalizer.md).
+Π is a projective plane of order 20 and G = Aut Π. We use [`sylow.md`](sylow.md), [`order7.md`](order7.md), [`nonsolvable.md`](nonsolvable.md), [`sl25.md`](sl25.md), [`homology19.md`](homology19.md) and [`order19_normalizer.md`](order19_normalizer.md); the order 400 is removed in [`order400.md`](order400.md).
 
 Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of order 5 has all its fixed points on a line l_τ and all its fixed lines through a point c_τ ∈ l_τ; it fixes f_τ = 1 + 5a_τ points, a_τ ∈ {0, 1, 2, 3, 4} (a = 0: a flag; a = 4: an elation). An element of order 3 is of antiflag type (one fixed point, one fixed line) or of Fano type (a fixed Fano subplane). Involutions are elations.
 
@@ -18,9 +18,9 @@ Notation (Lemma 2 of [`sylow.md`](sylow.md) and its Remark): an element τ of or
 | an element of order 19 of triangle type | 171 = 19 · 9 (and \|G\| = 19 unless type B or A1 of [`order19_normalizer.md`](order19_normalizer.md) occurs) | Proposition 5 below |
 | a homology of order 19 | 760 = 2³ · 5 · 19 or 1368 = 2³ · 3² · 19 | Proposition 6 below |
 | otherwise, a {2, 3}-group | order ≤ 48; order > 36 only for 2O or (Z₄ × Z₄) ⋊ Z₃ (order 48) | Theorem 3 below, refined in Corollary 9.4 of [`parity.md`](parity.md) and Corollary 11.3 of [`charparity.md`](charparity.md) |
-| otherwise, a {2, 5}-group | 400; the Sylow 5-subgroup is normal | Theorem 4 below |
+| otherwise, a {2, 5}-group | 400, and \|G\| ≠ 400 (so \|G\| ≤ 200); the Sylow 5-subgroup is normal | Theorem 4 below; Theorem 12 of [`order400.md`](order400.md) |
 
-In particular **|Aut Π| ≤ 400**, unless Π has a homology of order 19; then |Aut Π| ≤ 1368. (Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this.) This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md).
+In particular **|Aut Π| ≤ 200**, unless Π has a homology of order 19; then |Aut Π| ≤ 1368. (Kramer 1985 states, by computer, that there is no homology of order 19; we do not use this. If one accepts it, |Aut Π| ≤ 200.) Without Theorem 12 of [`order400.md`](order400.md) (by hand + computer), the first bound is 400. This improves the bound 2⁴ · 3³ · 5² · 7 · 19 = 1,436,400 of [`sylow.md`](sylow.md).
 
 **Dependence and confidence** (our own estimates after independent re-derivations; not peer reviewed).
 
@@ -31,9 +31,10 @@ In particular **|Aut Π| ≤ 400**, unless Π has a homology of order 19; then |
 | Proposition 2 (Z₅²), Theorem G3 | 95%, 93% | by hand |
 | Theorem 3 ({2, 3}-groups) | 92% (refinement 9.4: 90%; 11.3: 93%) | Sylow 3 shapes, Lemma 18 (S3); refinements: Theorem 9 of parity.md (no D₈), Theorem 11 of charparity.md (no Z₃ × Z₂²) |
 | Theorem 4 ({2, 5}-groups) | 95% | Theorem 14 (≤ 5 involutions) |
+| Theorem 12 of order400.md (no order 400) | 95% | Theorem 4, Lemma 4.1, Proposition 2; computer (two independent programs) |
 | Proposition 5 (triangle type) | 90% | Theorem 6 of order19_normalizer.md, Theorem D (d19.md, includes a computer result) |
 | Proposition 6 (homology) | 93% | Theorem 19h, which uses Proposition H7 (computer) for the bound |
-| Theorem B as a whole | 88% | all of the above; the case 7 uses Proposition H7 (computer) |
+| Theorem B as a whole | 88% | all of the above; the case 7 uses Proposition H7 (computer); the bound 200 uses Theorem 12 (computer) |
 
 ## 1. No element of order 15
 
@@ -121,6 +122,8 @@ Examples of the shapes: 108: (Z₃² × Z₂²) ⋊ Z₃ with M = T of type α, 
 *Proof.* |P| ≤ 25 and |S| ≤ 16. The number of Sylow 5-subgroups divides 16 and is ≡ 1 (mod 5): 1 or 16. If 16, then N_H(P) = P, which is abelian, so by Burnside's normal complement theorem H = K ⋊ P with |K| = 16, K = O₂(H). P acts on K/Φ(K) ≅ F₂^d with d ≤ 3 (K is not Z₂⁴: at most 5 involutions); 5 ∤ |GL(3, 2)|, so P acts trivially on K/Φ(K), hence on K. Then P ⊴ H, a contradiction. So P ⊴ H. ∎
 
 *Remark.* An element g of order 25: g⁵ is an elation with centre c and axis l, and g fixes only c and only l (on the 20 lines ≠ l through a point R ∈ l ∖ {c}, g⁵ fixes none, so ⟨g⟩ would have orbits of length 25 > 20).
+
+*Order 400.* |H| = 400 does not occur (Theorem 12 of [`order400.md`](order400.md)): if 25 divides |H|, every involution of H is a (c, l)-elation and H is semiregular off l (Lemma 12.1 there); for |H| = 400 this gives a (20, 20, 20, 1) relative difference set in H, which an exhaustive computer search rules out (contradiction in every case). So a {2, 5}-subgroup has order dividing 400 and at most 200.
 
 ## 5. Order 19, triangle type
 
