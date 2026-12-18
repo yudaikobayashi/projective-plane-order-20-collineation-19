@@ -1,6 +1,6 @@
 # Homologies of order 19 of a projective plane of order 20
 
-Π is a projective plane of order 20 and G = Aut Π. Kramer (1985, by computer; we know only the zbMATH review) states that Π has no homology of order 19. We do not use that. This note shows by hand that such a homology would be normal in G (Theorem 19h). It also shows by computer that it cannot commute with an element of order 7 (Proposition H7). We use [`sylow.md`](sylow.md) and Lemma 16 of [`order7.md`](order7.md).
+Π is a projective plane of order 20 and G = Aut Π. Kramer (1985, by computer; we know only the zbMATH review) states that Π has no homology of order 19. We do not use that. This note shows by hand that such a homology would be normal in G (Theorem 19h). It also shows by computer that it cannot commute with an element of order 7 (Proposition H7). We use [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md) and Lemma 16 of [`order7.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/order7.md).
 
 ## Main results
 
@@ -13,8 +13,8 @@
 - without Proposition H7, |C_G(ψ)| divides 19 · 420 and |G| divides 19 · 420 · 18.
 
 **Dependence and confidence.**
-- Proposition H7: computer search by two independently written programs, with controls. Confidence 97%. Code and expected output: [`../code/z133/`](../code/z133/).
-- Theorem 19h: normality by hand. It uses [`sylow.md`](sylow.md) (Lemma 2, Proposition 12, which uses Ghinelli–Jungnickel 2003) and Lemma 16 of [`order7.md`](order7.md) (CFSG). The bound 20520 also uses Proposition H7. Confidence 90% (our own estimate after an independent re-derivation; not peer reviewed).
+- Proposition H7: computer search by two independently written programs, with controls. Confidence 97%. Code and expected output: [`../code/z133/`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/tree/main/code/z133/).
+- Theorem 19h: normality by hand. It uses [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md) (Lemma 2, Proposition 12, which uses Ghinelli–Jungnickel 2003) and Lemma 16 of [`order7.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/order7.md) (CFSG). The bound 20520 also uses Proposition H7. Confidence 90% (our own estimate after an independent re-derivation; not peer reviewed).
 
 ## 1. Proposition H7: reduction to a finite search
 
@@ -24,7 +24,7 @@ Let ψ be a homology of order 19 = n − 1 with centre P and axis L, and τ a co
 - The homologies with centre P and axis L form a group of order dividing 19, so it is ⟨ψ⟩. It is regular on the 19 points ≠ P of each line r through P that are not on L.
 - Dually, for R ∈ L, ⟨ψ⟩ is regular on the 19 lines through R other than L and RP.
 
-**τ.** τ fixes P and L (they are determined by ψ). By Lemma 2 of [`sylow.md`](sylow.md), τ fixes exactly one point and one line, so its antiflag is (P, L). Hence τ is semiregular on the 21 points of L (3 orbits) and on the 21 lines through P.
+**τ.** τ fixes P and L (they are determined by ψ). By Lemma 2 of [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md), τ fixes exactly one point and one line, so its antiflag is (P, L). Hence τ is semiregular on the 21 points of L (3 orbits) and on the 21 lines through P.
 
 **Coordinates.**
 - Rows: the 21 lines r through P. On each, choose a base point x_r (not P, not on L).
@@ -55,7 +55,7 @@ The two programs use different formulations of the search, so their node counts 
 - PG(2, 4), PG(2, 8), PG(2, 16): solutions exist and are all planes.
 - n = 6, 10: no solution, as there is no plane.
 - The normalisation loses no solutions: without it, the count equals the count with the shifts fixed × N^{2B−1} (e.g. PG(2, 8), B = T = 3: 36 → 605,052 = 36 · 7⁵).
-- The full table is in [`../code/z133/README.md`](../code/z133/README.md).
+- The full table is in [`../code/z133/README.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/code/z133/README.md).
 
 ## 2. Theorem 19h
 
@@ -63,7 +63,7 @@ Let ψ be a homology of order 19 with centre P and axis L, and H = ⟨ψ⟩.
 
 ### (a) The Sylow 19-subgroup is H
 
-By Proposition 12 of [`sylow.md`](sylow.md), Sylow 19-subgroups have order 19.
+By Proposition 12 of [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md), Sylow 19-subgroups have order 19.
 
 ### (b) The centraliser of ψ
 
@@ -77,7 +77,7 @@ Every element of C_G(ψ) preserves Fix(ψ) = L ∪ {P}, so it fixes P and L.
   - If ρ is of Fano type, ψ acts on F = Fix(ρ) through PGL(3, 2), of order 168, prime to 19. So ψ fixes the 7 points of F. But at most 3 of them lie on L, so at least 3 lie off L ∪ {P}, the set of fixed points of ψ. Contradiction.
   - So ρ is of antiflag type. It fixes P, so its antiflag is (P, L′) with L′ a ψ-invariant line not through P, i.e. L′ = L.
   - A 3-subgroup of C_G(ψ): every non-trivial element has a power of order 3 fixing no point of L, so the subgroup is semiregular on the 21 points of L, of order ≤ 3.
-- **5-elements.** Let τ ∈ C_G(ψ) have order 5. τ fixes P and L. By Lemma 2 and its Remark in [`sylow.md`](sylow.md), the fixed points of τ lie on a line l_τ and its fixed lines pass through c_τ ∈ l_τ.
+- **5-elements.** Let τ ∈ C_G(ψ) have order 5. τ fixes P and L. By Lemma 2 and its Remark in [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md), the fixed points of τ lie on a line l_τ and its fixed lines pass through c_τ ∈ l_τ.
   - τ fixes the antiflag (P, L), so it is not of flag type. So c_τ ∈ L (L is fixed) and P ∈ l_τ, hence l_τ = P c_τ.
   - ψ preserves Fix(τ) and fixes l_τ (a line through P). On l_τ ∖ {P, c_τ}, ψ is regular (19 points), so Fix(τ) meets it in 0 or 19 points. So f(τ) ∈ {2, 21}; f ≡ 1 (mod 5) gives f = 21.
   - So τ is an elation with centre c_τ and axis P c_τ.
@@ -91,12 +91,12 @@ So |C_G(ψ)| divides 19 · 4 · 3 · 5 = 19 · 60 (with Proposition H7), or 19 �
 
 Let O be the largest normal subgroup of G of order prime to 19.
 - For each prime p, ψ normalises a Sylow p-subgroup S_p of O (their number divides |O|, so it is prime to 19).
-- |S_p| ≡ |C_{S_p}(ψ)| (mod 19). The difference is p^b(p^{a−b} − 1) with p^a = |S_p|. The order of p modulo 19 is 18, 18, 9, 3 for p = 2, 3, 5, 7, larger than a − b ≤ 6, 3, 3, 1 (even with the first bounds 2⁶, 3³, 5³, 7 of [`sylow.md`](sylow.md)). So S_p = C_{S_p}(ψ).
+- |S_p| ≡ |C_{S_p}(ψ)| (mod 19). The difference is p^b(p^{a−b} − 1) with p^a = |S_p|. The order of p modulo 19 is 18, 18, 9, 3 for p = 2, 3, 5, 7, larger than a − b ≤ 6, 3, 3, 1 (even with the first bounds 2⁶, 3³, 5³, 7 of [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md)). So S_p = C_{S_p}(ψ).
 - These Sylow subgroups, one for each p, generate O (the subgroup they generate has order divisible by every prime power dividing |O|). So **O ≤ C_G(ψ)**.
 
 ### (d) The minimal normal subgroup of G/O
 
-Put Ḡ = G/O. Ḡ has no non-trivial normal subgroup of order prime to 19, so a minimal normal subgroup M̄ has order divisible by 19. It is Z₁₉ or T^k with T simple; 19² ∤ |G| gives k = 1, and by Lemma 16 of [`order7.md`](order7.md) the only non-abelian simple T with 19 | |T| and |T| dividing |G| is PSL(2, 19).
+Put Ḡ = G/O. Ḡ has no non-trivial normal subgroup of order prime to 19, so a minimal normal subgroup M̄ has order divisible by 19. It is Z₁₉ or T^k with T simple; 19² ∤ |G| gives k = 1, and by Lemma 16 of [`order7.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/order7.md) the only non-abelian simple T with 19 | |T| and |T| dividing |G| is PSL(2, 19).
 
 **Case M̄ ≅ Z₁₉.** Its preimage is HO = H × O (by (c)). H is characteristic in it, so **H ⊴ G**. Then G preserves Fix(ψ): it fixes P and L (L is the only line fixed pointwise, P the only fixed point off L). G/C_G(ψ) embeds in Aut(Z₁₉) ≅ Z₁₈, so |G| divides 18 · |C_G(ψ)|, which divides 20520 (or 19 · 420 · 18 without Proposition H7).
 
@@ -121,7 +121,7 @@ Let M be the preimage of M̄. Standard facts on PSL(2, 19): it acts 2-transitive
 **An element ρ of order 3.** Let C = C_G(O), normal in G. Each H_x ≤ C, so Y ≤ C ∩ M, and YO/O = M̄.
 - Take ρ̄ ∈ M̄ of order 3 in the stabiliser of the points ∞, 0. Take y ∈ Y with image ρ̄, and let ρ be its 3-part. Then ρ ∈ C maps to ρ̄, and ρ³ ∈ O has no 3-part, so ρ has order exactly 3.
 - ρ normalises H_∞O = H_∞ × O, hence H_∞; likewise H₀. So ρ fixes P_∞, P₀, the line m = P_∞P₀, and L_∞, hence Q.
-- ρ has ≥ 3 fixed points, so it is of Fano type (Lemma 2 of [`sylow.md`](sylow.md)). Let F = Fix(ρ). m, L_∞, L₀ are lines of F.
+- ρ has ≥ 3 fixed points, so it is of Fano type (Lemma 2 of [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md)). Let F = Fix(ρ). m, L_∞, L₀ are lines of F.
 
 **Labels in F.** F ∩ L_∞ = {Q, U₁, U₂} and F ∩ L₀ = {Q, V₁, V₂}. The 7 points P_∞, P₀, Q, U₁, U₂, V₁, V₂ are distinct (L_∞ ∩ m = L₀ ∩ m = L_∞ ∩ L₀ = Q). The two lines of F through P_∞ other than m are a₁ = P_∞U₁V₁ and a₂ = P_∞U₂V₂ (after renaming). The two through P₀ are then b₁ = P₀U₁V₂ and b₂ = P₀U₂V₁ (b₁ = P₀U₁V₁ would equal a₁ and contain P_∞, P₀, so be m).
 
@@ -141,5 +141,5 @@ Let M be the preimage of M̄. Standard facts on PSL(2, 19): it acts 2-transitive
 
 ## References
 
-- D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48 (via Proposition 12 of [`sylow.md`](sylow.md)).
+- D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48 (via Proposition 12 of [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md)).
 - E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007). Not used.
