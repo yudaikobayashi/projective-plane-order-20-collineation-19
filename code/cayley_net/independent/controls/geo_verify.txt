@@ -1,0 +1,9 @@
+verify N=3 k=2 planes=1 not_planes=0
+verify N=7 k=2 planes=4 not_planes=0
+verify N=7 k=3 planes=4 not_planes=0
+verify N=7 k=4 planes=4 not_planes=0
+verify N=7 k=5 planes=4 not_planes=0
+verify N=7 k=6 planes=4 not_planes=0
+verify N=15 k=2 planes=1 not_planes=0
+verify N=15 k=8 planes=1 not_planes=0
+verify N=15 k=14 planes=3 not_planes=0

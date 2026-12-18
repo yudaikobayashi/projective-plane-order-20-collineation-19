@@ -1,0 +1,1 @@
+ksearch N=17 k=2 sym=1: row0=2881 nodes=31862084 sols=0

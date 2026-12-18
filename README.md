@@ -1,6 +1,6 @@
 # Collineations of order 19 of a projective plane of order 20
 
-Let Π be a projective plane of order 20 (whether one exists is open). This repository is about collineations of Π of order 19: the normaliser of one that fixes a triangle, the case D19 (removed), and homologies of order 19.
+Let Π be a projective plane of order 20 (whether one exists is open). This repository is about collineations of Π of order 19: the normaliser of one that fixes a triangle, the case D19 (removed), the 3-net of such a collineation (not the Cayley net of Z₁₉), and homologies of order 19.
 
 **Order 19 (Theorem 6, Corollary 7).** Let Π be a projective plane of order 20 that has a collineation σ of order 19 that fixes exactly a triangle (every collineation of order 19 does, by Kramer 1985). Then:
 
@@ -24,12 +24,19 @@ So Aut Π is the cyclic group of order 19, unless Aut Π contains one of four ex
 
 A7 has also been removed by two independent computer searches; that code will be added here. So the remaining types are **B and A1**.
 
+**The 3-net is not the Cayley net of Z₁₉** ([`notes/cayley_net.md`](notes/cayley_net.md)). **Theorem C.** If Π has a collineation σ of order 19 of triangle type, then the 3-net formed by the points off the triangle and the lines through its vertices is not isomorphic to the Cayley net of Z₁₉; equivalently, the function f (w − u = f(v − u) on the points off the triangle) is not additive. No assumption is made on the normaliser of ⟨σ⟩.
+
+- By hand: the net is the Cayley net iff f(x) = kx; then the lines satisfy the same rule (g = f), and renaming the vertices reduces the 17 values of k to 4 (k = 18, 8, 3, 4).
+- By computer: an exhaustive search for each of the 4 values finds a contradiction in every case (about 2.6–2.9 × 10⁹ nodes each). A second, independently written program passes all controls and found a contradiction in a random 2.4% sample of the tree for k = 18 and in three heavy subtrees; its full run is in progress. The code is in [`code/cayley_net/`](code/cayley_net/).
+- k = 18 is f = −1, the net of Theorem D(b); so with Theorem D this is another proof that D19 does not occur.
+
 **Homology of order 19** ([`notes/homology19.md`](notes/homology19.md)). If Π has a homology ψ of order 19, then ⟨ψ⟩ ⊴ Aut Π and Aut Π fixes its centre and axis (Theorem 19h, by hand), and |Aut Π| divides 20520 (this bound uses H7: no homology of order 19 commutes with a collineation of order 7, by computer, two independent programs). Kramer 1985 states that there is no homology of order 19; we do not use this.
 
 | result | note | method | confidence |
 |---|---|---|---|
 | Order 19, triangle type: centraliser, Sylow 19-subgroups, the four types B, A1, A7, D19 | [`order19_normalizer.md`](notes/order19_normalizer.md) | by hand | see the note |
 | no inverting involution (D19) | [`d19.md`](notes/d19.md), [`code/d19/`](code/d19/) | Theorem D by hand + computer | 98% |
+| Theorem C: the 3-net of σ is not the Cayley net of Z₁₉ (f not additive), no assumption on the normaliser | [`cayley_net.md`](notes/cayley_net.md), [`code/cayley_net/`](code/cayley_net/) | reduction by hand + computer (one exhaustive program; second program: controls and a 2.4% sample, full run in progress) | 96% |
 | homology of order 19 is normal; \|Aut Π\| divides 20520 | [`homology19.md`](notes/homology19.md) | by hand; the bound uses H7 | 90% |
 | H7: no homology of order 19 commutes with an element of order 7 | [`homology19.md`](notes/homology19.md), [`code/z133/`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/tree/main/code/z133/) | computer, two independent programs | 97% |
 
@@ -37,7 +44,7 @@ This is a progress report. The goal is to remove all four types, which would pro
 
 The results on the whole group Aut Π (Aut Π is solvable, |Aut Π| ≤ 200 unless there is a homology of order 19, the Sylow structure, the order-7 case, no subgroup of order 400, and so on) have moved to [projective-plane-order-20-solvable-collineation-group](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group). The notes here link to them where they are used.
 
-> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The order-19 results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. The confidence and dependencies of the other results are in the table above and in each note.
+> **Status.** **Not peer reviewed.** The proofs in [`notes/order19_normalizer.md`](notes/order19_normalizer.md) and Theorem D in [`notes/d19.md`](notes/d19.md) are by hand and were re-derived independently. The order-19 results use one published theorem, Ghinelli–Jungnickel 2003 (Theorem 5.7(c)), which we have read. Kramer 1985 (no homology of order 19, by computer) is needed only to pass from "σ fixes a triangle" to "any collineation of order 19"; we know that paper only from its zbMATH review. The D19 result for n = 20 is by computer; our confidence is 98%. Theorem C is by computer after a reduction by hand; our confidence is 96%. The confidence and dependencies of the other results are in the table above and in each note.
 > Most derivations and all programs were made by AI (Claude, Anthropic) under the author's direction.
 
 ## Terms
@@ -51,7 +58,7 @@ The results on the whole group Aut Π (Aut Π is solvable, |Aut Π| ≤ 200 unle
 | case | status |
 |---|---|
 | 19, homology | excluded: Kramer 1985. Without it: ⟨ψ⟩ ⊴ Aut Π and \|Aut Π\| divides 20520; no element of order 7 commutes with ψ (computer) ([`homology19.md`](notes/homology19.md)) |
-| 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer) |
+| 19, triangle type | open; this repository (D19 and A7 removed; B, A1 remain). Sylow 19-subgroup has order ≤ 19 (without Kramer). The 3-net is not the Cayley net of Z₁₉ ([`cayley_net.md`](notes/cayley_net.md)) |
 
 Groups of order 19², 19²·2 and 19²·18 are known not to occur (Kramer 1985).
 
@@ -59,8 +66,10 @@ Groups of order 19², 19²·2 and 19²·18 are known not to occur (Kramer 1985).
 
 - [`notes/order19_normalizer.md`](notes/order19_normalizer.md): the proofs (Lemmas 1–3, Propositions 4–5, Theorem 6) and the status of the four remaining types.
 - [`notes/d19.md`](notes/d19.md): Theorem D with proof, the reduction of D19 to a finite problem, and the computer result with controls.
+- [`notes/cayley_net.md`](notes/cayley_net.md): Theorem C (the 3-net is not the Cayley net of Z₁₉): the reduction to f(x) = kx and four values of k, the finite problem, the computer result, the independent program and its status.
 - [`notes/homology19.md`](notes/homology19.md): Theorem 19h (a homology of order 19 is normal) and Proposition H7 (the Z₁₉ × Z₇ search; its programs are in [`code/z133/`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/tree/main/code/z133/) of the other repository).
 - [`code/d19/`](code/d19/): the D19 programs, the certificate, and how to run them.
+- [`code/cayley_net/`](code/cayley_net/): the Theorem C programs (`ksearch2`, and the independent `vsearch3`), logs, controls, and how to run them.
 
 ## References
 
