@@ -1,0 +1,4 @@
+q=4: symmetric=True diffprop=True f_x involutions=True sharply transitive=True #colour-automorphisms=4 all involutions=True each = some f_x: True
+q=8: symmetric=True diffprop=True f_x involutions=True sharply transitive=True #colour-automorphisms=8 all involutions=True each = some f_x: True
+q=16: symmetric=True diffprop=True f_x involutions=True sharply transitive=True #colour-automorphisms=16 all involutions=True each = some f_x: True
+q=32: symmetric=True diffprop=True f_x involutions=True sharply transitive=True #colour-automorphisms=32 all involutions=True each = some f_x: True

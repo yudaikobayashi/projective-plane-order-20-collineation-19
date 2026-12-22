@@ -1,8 +1,8 @@
 # Collineations of order 19 of a projective plane of order 20: the normaliser
 
-Π is a projective plane of order 20 (v = 421 points, 421 is prime), G = Aut Π. All proofs here are by hand.
+Π is a projective plane of order 20 (v = 421 points, 421 is prime), G = Aut Π. All proofs here are by hand, except that Theorem 8 combines them with the computer results of [`d19.md`](d19.md) and [`order3.md`](order3.md).
 
-**The main results (Proposition 4, Theorem 6, Corollary 7) use only [GJ] and the standard facts below.** [K], [C] and [G] are used only in Lemma 1 and in the Remark after Corollary 7.
+**The main results (Proposition 4, Theorem 6, Corollary 7) use only [GJ] and the standard facts below; Theorem 8 adds computer results (types D19, B, A1, A7).** [K], [C] and [G] are used only in Lemma 1.
 
 Results used without proof:
 
@@ -130,16 +130,21 @@ N_G(⟨σ⟩)/C_G(σ) embeds in Aut(Z₁₉) ≅ Z₁₈.
 
 **Corollary 7.** Let Π be a projective plane of order 20 that has a collineation of order 19 of triangle type. Then Aut Π ≅ Z₁₉, unless Aut Π contains a subgroup of type D19, B, A1 or A7 of Proposition 5.
 
-**Remark.** With [K] (no homology of order 19), Corollary 7 holds for every collineation of order 19.
+**Theorem 8.** Let Π be a projective plane of order 20 that has a collineation of order 19 of triangle type. Then **Aut Π ≅ Z₁₉**.
 
-## 6. Status of the four remaining types (2026-12-18)
+*Proof.* By Corollary 7 it suffices that none of the types D19, B, A1, A7 occurs. D19: Theorem D of [`d19.md`](d19.md) (by hand) and the computer result there. B, A1, A7: Theorem T3 of [`order3.md`](order3.md) (by computer). ∎
 
-After D19, the open types are B and A1.
+Theorem 8 uses [GJ] (Proposition 4) and computer searches (D19, B, A1, A7). It does not use [K], [C], [G] or CFSG.
 
+**Remark.** Theorem H of [`homology19_group.md`](homology19_group.md) gives the same conclusion when Π has a homology of order 19, without [K]. By Lemma 2 every collineation of order 19 is a homology or of triangle type, so **every plane of order 20 with a collineation of order 19 has Aut Π ≅ Z₁₉**. (With [K] alone, Theorem 8 would already cover every collineation of order 19.)
+
+## 6. Status of the four types (2026-12-22)
+
+None of the four types occurs.
 
 | type | group | status |
 |---|---|---|
-| A7 | Z₁₉ ⋊ Z₃ | no plane: two independent computer searches agree (code will be added here) |
-| B | Z₁₉ ⋊ Z₃ | search running; the subcase "f additive" gives no plane |
-| A1 | Z₁₉ ⋊ Z₃ | search running (500 orbit matrices × 2) |
-| D19 | dihedral of order 38 | **does not occur**: Theorem D (by hand, all even n ≥ 6) and a computer search, two independent pairs of programs plus a certificate; see [`d19.md`](d19.md) and [`../code/d19/`](../code/d19/) |
+| D19 | dihedral of order 38 | **does not occur**: Theorem D (by hand, all even n ≥ 6) and a computer search, two independent pairs of programs plus a certificate; see [`d19.md`](d19.md) and [`../code/d19/`](../code/d19/). Theorem C for k = 18 ([`cayley_net.md`](cayley_net.md)) is a further proof |
+| B | Z₁₉ ⋊ Z₃ | **does not occur**: two separately written exhaustive searches; see [`order3.md`](order3.md) §2 |
+| A1 | Z₁₉ ⋊ Z₃ | **does not occur**: an exhaustive row search and a search through the 500 orbit matrices; see [`order3.md`](order3.md) §3.1 |
+| A7 | Z₁₉ ⋊ Z₃ | **does not occur**: the fixed-row problem of the unique orbit matrix, by a search and by CP-SAT; a third, row search is in progress; see [`order3.md`](order3.md) §3.2 |

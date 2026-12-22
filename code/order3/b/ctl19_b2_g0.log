@@ -1,0 +1,8 @@
+priority class = 0x40 pid = 42876
+N=19 alpha=7: orthomorphisms commuting with alpha: 5221, canonical: 939
+g#0 nodes=60978827 sols=0
+partial: 1 of 939 g done, nodes=60978827, sols=0
+
+real	2m55.298s
+user	0m0.000s
+sys	0m0.015s

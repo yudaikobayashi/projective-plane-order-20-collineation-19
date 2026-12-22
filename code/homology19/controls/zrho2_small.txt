@@ -1,0 +1,18 @@
+== N=7
+zrho N=7 FIX=0 M=1: 9 indices, 12 variables, 3 fixed by gauge, 3 groups
+total N=7 FIX=0 M=1: nodes=8 sols=1 weighted_sols=36
+zrho N=7 FIX=3 M=2: 9 indices, 14 variables, 2 fixed by gauge, 5 groups
+total N=7 FIX=3 M=2: nodes=24 sols=1 weighted_sols=36
+zrho N=7 FIX=0 M=2: 9 indices, 12 variables, 3 fixed by gauge, 3 groups
+total N=7 FIX=0 M=2: nodes=2 sols=0 weighted_sols=0
+zrho N=7 FIX=1 M=1: 9 indices, 20 variables, 8 fixed by gauge, 5 groups
+total N=7 FIX=1 M=1: nodes=8 sols=1 weighted_sols=96
+== N=13
+zrho N=13 FIX=0 M=1: 15 indices, 35 variables, 5 fixed by gauge, 5 groups
+total N=13 FIX=0 M=1: nodes=535 sols=0 weighted_sols=0
+zrho N=13 FIX=3 M=3: 15 indices, 37 variables, 4 fixed by gauge, 7 groups
+total N=13 FIX=3 M=3: nodes=1202 sols=0 weighted_sols=0
+zrho N=13 FIX=0 M=3: 15 indices, 35 variables, 5 fixed by gauge, 5 groups
+total N=13 FIX=0 M=3: nodes=206 sols=0 weighted_sols=0
+zrho N=13 FIX=1 M=1: 15 indices, 56 variables, 14 fixed by gauge, 8 groups
+total N=13 FIX=1 M=1: nodes=150 sols=0 weighted_sols=0

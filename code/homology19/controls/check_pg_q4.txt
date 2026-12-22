@@ -1,0 +1,9 @@
+standard form symmetric: True
+delta polarity: True  absolute points: 5  all on L: True
+|N(H) part enumerated| = 360  |C(psi)| = 180  |K| = 120
+multipliers occurring: [1, 2]  inverting psi: 180
+H2 violations: 0
+involutions with centre A_0, axis PA_0: 3  each acts as one colour: True
+involutions in K_0: 15  multiplicity of lambda(x)1: 3.0  predicted (q+2)/2 = 3.0
+order-3 elements of K: 20  formula alpha=-beta and w(pi i,pi k)=m w+beta_i+beta_k holds: True
+(multiplier, fixed pts on L, fixed pts total) types: [(1, 2, 3)]

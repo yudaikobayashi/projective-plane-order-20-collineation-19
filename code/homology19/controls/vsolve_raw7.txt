@@ -1,0 +1,8 @@
+case A N=7 V=9 m=1 orbits=12
+RAW case=A N=7 m=1 nodes=247 sols=36
+case B1 N=7 V=9 m=2 orbits=14
+RAW case=B1 N=7 m=2 nodes=442 sols=36
+case B2 N=7 V=9 m=2 orbits=12
+RAW case=B2 N=7 m=2 nodes=145 sols=0
+case T N=7 V=9 m=1 orbits=20
+RAW case=T N=7 m=1 nodes=937 sols=96

@@ -1,0 +1,2 @@
+rep 0 (row 0): phi solutions 12, after rho/within-cycle filter 0
+CSP RESULT UNSAT (empty domain) ms 32 prio 0x40

@@ -1,0 +1,18 @@
+case A N=13 V=15 m=1 orbits=35
+RAW case=A N=13 m=1 nodes=1886377 sols=0
+
+real	0m6.960s
+user	0m0.031s
+sys	0m0.000s
+case B1 N=13 V=15 m=3 orbits=37
+RAW case=B1 N=13 m=3 nodes=11555476 sols=0
+
+real	1m12.453s
+user	0m0.000s
+sys	0m0.015s
+case B2 N=13 V=15 m=3 orbits=35
+RAW case=B2 N=13 m=3 nodes=536377 sols=0
+
+real	0m0.997s
+user	0m0.015s
+sys	0m0.000s

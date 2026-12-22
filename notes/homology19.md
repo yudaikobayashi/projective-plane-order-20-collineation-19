@@ -1,6 +1,8 @@
 # Homologies of order 19 of a projective plane of order 20
 
-Π is a projective plane of order 20 and G = Aut Π. Kramer (1985, by computer; we know only the zbMATH review) states that Π has no homology of order 19. We do not use that. This note shows by hand that such a homology would be normal in G (Theorem 19h). It also shows by computer that it cannot commute with an element of order 7 (Proposition H7). We use [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md) and Lemma 16 of [`order7.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/order7.md).
+Π is a projective plane of order 20 and G = Aut Π. Kramer (1985, by computer; we know only the zbMATH review) states that Π has no homology of order 19. We do not use that. This note shows by hand that such a homology would be normal in G (Theorem 19h). It also shows by computer that it cannot commute with an element of order 7 (Proposition H7).
+
+**Update (2026-12-22).** [`homology19_group.md`](homology19_group.md) continues from Theorem 19h: if Π has a homology ψ of order 19, then **G = ⟨ψ⟩ ≅ Z₁₉** (Theorem H; by hand and two computer searches). The bound 20520 below is superseded by it. We use [`sylow.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/sylow.md) and Lemma 16 of [`order7.md`](https://github.com/yudaikobayashi/projective-plane-order-20-solvable-collineation-group/blob/main/notes/order7.md).
 
 ## Main results
 

@@ -1,0 +1,15 @@
+case=A N=7 m=1: random trials=20, generator applications=240, failures=0
+  solutions in file=36 (all independently verified), image failures=0
+case=B1 N=7 m=2: random trials=20, generator applications=240, failures=0
+  solutions in file=36 (all independently verified), image failures=0
+case=B2 N=7 m=2: random trials=20, generator applications=220, failures=0
+case=T N=7 m=1: random trials=20, generator applications=240, failures=0
+  solutions in file=96 (all independently verified), image failures=0
+case=A N=13 m=1: random trials=10, generator applications=270, failures=0
+case=A N=19 m=1: random trials=5, generator applications=230, failures=0
+case=B1 N=13 m=3: random trials=10, generator applications=270, failures=0
+case=B1 N=19 m=7: random trials=5, generator applications=230, failures=0
+case=B2 N=13 m=3: random trials=10, generator applications=260, failures=0
+case=B2 N=19 m=7: random trials=5, generator applications=225, failures=0
+case=T N=13 m=1: random trials=10, generator applications=330, failures=0
+case=T N=19 m=1: random trials=5, generator applications=315, failures=0
