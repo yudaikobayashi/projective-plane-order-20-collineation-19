@@ -82,10 +82,10 @@ Groups of order 19², 19²·2, 19²·6 and 19²·18 are known not to occur (Kram
 
 - D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48.
 - E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007; known to us from the review).
-- E. Kramer, On projective planes of order 20, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007; no group of order 19²·18).
+- E. Kramer, On projective planes of order 20, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007; read; no group of order 19²·18).
 - E. Kramer, A new result about projective planes of order 20, Rad Jugoslav. Akad. Znan. Umjet. 413, Mat. Znan. 4 (1985) 31–37 (zbMATH 0591.51005; no group of order 19²·2).
 - E. Kramer, doctoral dissertation, Priština 1983 (not obtained; by the previous paper it excludes groups of order 19²·18 and 19²·6).
-- V. Cigić, Einige Möglichkeiten einer Kollineation der Primzahlordnung p auf projektiven Ebenen der Ordnung p+2 und p+3, Rad. 78, Odjeljenje Prir. Mat. Nauka 24 (1985) 45–51 (zbMATH 0576.51006; known to us from the review).
+- V. Cigić, Neke mogućnosti operiranja kolineacije prim reda p na projektivnim ravninama reda p+2 i p+3 (German summary: Einige Möglichkeiten einer Kollineation der Primzahlordnung p auf projektiven Ebenen der Ordnung p+2 und p+3), Rad. ANUBiH 78, Odjeljenje Prir. Mat. Nauka 24 (1985) 45–51 (zbMATH 0576.51006; read).
 - R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.
 - R. Baer, Polarities in finite projective planes, Bull. Amer. Math. Soc. 52 (1946) 77–93.
 - Y. J. Ionin, Generalized conference matrices and projective planes, European J. Combin. 28 (2007) 1943–1954 (cf.; not read, see [`notes/homology19_group.md`](notes/homology19_group.md)).

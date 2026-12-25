@@ -9,7 +9,7 @@ Results used without proof:
 - **[GJ]** D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48, Theorem 5.7(c) (p. S45). It says: if a plane of order n ≡ 4 or 6 (mod 8) has an abelian collineation group of order (n − 1)² that fixes a triangle and is regular on the points off the triangle's sides, then n is a square. We have read this paper.
 
 - **[K]** Kramer (1985), Rad. Mat. 1, 173–177: Π has no homology of order 19. This was proved by computer. We have read only the zbMATH review.
-- **[C]** Cigić (1985), Rad (Sarajevo) 78, 45–51: Π has no collineation of order 17. We have read only the zbMATH review (Zbl 0576.51006).
+- **[C]** Cigić (1985), Rad (Sarajevo) 78, 45–51: Π has no collineation of order 17 (theorem on p. 50, proved by hand). We have read this paper (Zbl 0576.51006).
 - **[G]** Gordon (1994), Electron. J. Combin. 1, #R6: there is no cyclic planar difference set of order 20. Hence Π has no collineation of order 421.
 - Standard facts:
   - The fixed elements of a collineation form a closed configuration.
