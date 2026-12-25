@@ -4,6 +4,8 @@ Let Π be a projective plane of order 20 (whether one exists is open). This repo
 
 **Main theorem.** If a projective plane Π of order 20 has a collineation of order 19, then **Aut Π ≅ Z₁₉**.
 
+**What was known.** The homology case does not occur: Kramer 1985 (by computer; known to us from the zbMATH review) shows that a plane of order 20 has no homology of order 19. Given that result, only the triangle case remains, and that is the part of the theorem we did not find in the literature we searched. The homology case below is independent of Kramer's result and weaker than it.
+
 A collineation of order 19 is a homology or fixes exactly a triangle (Lemma 2 of [`notes/order19_normalizer.md`](notes/order19_normalizer.md)). The two cases are proved separately:
 
 - **Triangle type (Theorem 8 of [`notes/order19_normalizer.md`](notes/order19_normalizer.md)).** By hand: the centraliser of σ is ⟨σ⟩, the Sylow 19-subgroups have order 19, and if the normaliser of ⟨σ⟩ is ⟨σ⟩ then Aut Π = ⟨σ⟩ (Theorem 6). Otherwise Aut Π contains one of four groups normalising ⟨σ⟩: D19 (dihedral of order 38) or Z₁₉ ⋊ Z₃ of type B, A1 or A7. None of them occurs:
@@ -61,7 +63,7 @@ The results on the whole group Aut Π (Aut Π is solvable, |Aut Π| ≤ 100 or A
 | 19, homology | excluded by Kramer 1985 (computer; known to us from the zbMATH review). Here, without Kramer: Aut Π ≅ Z₁₉ ([`homology19_group.md`](notes/homology19_group.md)) |
 | 19, triangle type | Aut Π ≅ Z₁₉ (this repository; D19, B, A1, A7 removed) |
 
-Groups of order 19², 19²·2 and 19²·18 are known not to occur (Kramer 1985).
+Groups of order 19², 19²·2, 19²·6 and 19²·18 are known not to occur (Kramer 1983, 1985).
 
 ## Contents
 
@@ -79,9 +81,11 @@ Groups of order 19², 19²·2 and 19²·18 are known not to occur (Kramer 1985).
 ## References
 
 - D. Ghinelli, D. Jungnickel, On finite projective planes in Lenz–Barlotti class at least I.3, Adv. Geom. (2003), Special Issue, S28–S48.
-- E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007).
-- E. Kramer, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007); Rad JAZU 413 (1985) 31–37 (zbMATH 0591.51005).
-- Dž. Cigić, Rad (Sarajevo) 78 (1985) 45–51 (zbMATH 0576.51006).
+- E. Kramer, On projective planes of order 20, Rad. Mat. 1 (1985) 173–177 (zbMATH 0588.51007; known to us from the review).
+- E. Kramer, On projective planes of order 20, Mat. Vesnik 37 (1985) 385–388 (zbMATH 0587.51007; no group of order 19²·18).
+- E. Kramer, A new result about projective planes of order 20, Rad Jugoslav. Akad. Znan. Umjet. 413, Mat. Znan. 4 (1985) 31–37 (zbMATH 0591.51005; no group of order 19²·2).
+- E. Kramer, doctoral dissertation, Priština 1983 (not obtained; by the previous paper it excludes groups of order 19²·18 and 19²·6).
+- V. Cigić, Einige Möglichkeiten einer Kollineation der Primzahlordnung p auf projektiven Ebenen der Ordnung p+2 und p+3, Rad. 78, Odjeljenje Prir. Mat. Nauka 24 (1985) 45–51 (zbMATH 0576.51006; known to us from the review).
 - R. Baer, Projectivities with fixed points on every line of the plane, Bull. Amer. Math. Soc. 52 (1946) 273–286.
 - R. Baer, Polarities in finite projective planes, Bull. Amer. Math. Soc. 52 (1946) 77–93.
 - Y. J. Ionin, Generalized conference matrices and projective planes, European J. Combin. 28 (2007) 1943–1954 (cf.; not read, see [`notes/homology19_group.md`](notes/homology19_group.md)).
