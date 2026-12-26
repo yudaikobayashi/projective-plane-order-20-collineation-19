@@ -55,6 +55,16 @@ So Theorem C says exactly: f is not additive.
 
 In particular the interior point (c₀, c₁, c₂) is the **pole** of ℓ, and ℓ ↦ pole is a bijection.
 
+**Sources.** The summation in this proof is a known lemma on Latin squares. The interior points of ℓ form a partial transversal of length N − 1 of the Cayley table of E, missing row c₀, column c₁ and symbol c₂, and for an abelian group whose Sylow 2-subgroups are trivial or non-cyclic the missing symbol is the sum of the missing row and column: Best, Marbach, Stones and Wanless (2019), Lemma 1, who attribute the result to Belyavskaya and Russu. When the plane has an abelian collineation group of order (n − 1)² fixing the triangle, the corresponding statement is also known: Ghinelli and Jungnickel (2003), Proposition 4.3, and Kantor (1974), (4.12)(i), who quotes it from Hughes (1955). We have not found it stated for a group of order n − 1 only, or without a group; we claim no priority.
+
+**Remark (general form).** The proof uses no collineation, only that each pencil line meets ℓ once. Let Π be any plane of order n with a triangle, N = n − 1, and suppose the pencil lines can be labelled by a group G of order N (not necessarily abelian, N odd or even) so that p₀(x), p₁(y), p₂(z) are concurrent exactly when z = xy. Let δ be the image in G/G′ of the product of all elements of G; δ ≠ 1 exactly when the Sylow 2-subgroups of G are cyclic and non-trivial. Multiplying z = xy over the interior points of ℓ in G/G′ gives
+
+  c₂ ≡ δ · c₀ · c₁ (mod G′).
+
+- If the Sylow 2-subgroups of G are cyclic and non-trivial (so n is odd), no interior line has c₂ = c₀c₁: no quadrangle containing the triangle has collinear diagonal points, and the triangle lies in no Fano subplane. Example: PG(2, q), q odd.
+- If G is abelian and its Sylow 2-subgroups are trivial or non-cyclic (in particular if G is abelian and n is even), then c₂ = c₀c₁ for every interior line, as in Lemma F: every quadrangle containing the triangle has collinear diagonal points, and the triangle lies in exactly (n − 1)² Fano subplanes.
+- For non-abelian G only the congruence modulo G′ holds. In the nearfield plane of order 9, with the triangle (0,0), (0), (∞), G is the quaternion group, δ = 1, and c₂ = −c₀c₁ for every interior line.
+
 ### 2.3 Four classes of k suffice
 
 Renaming the vertices changes k but not Π or σ (the labels keep σ = +1):

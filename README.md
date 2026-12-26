@@ -92,6 +92,9 @@ Groups of order 19², 19²·2, 19²·6 and 19²·18 are known not to occur (Kram
 - D. Jungnickel, On automorphism groups of divisible designs, Canad. J. Math. 34 (1982) 257–297.
 - D. M. Gordon, The prime power conjecture is true for n < 2,000,000, Electron. J. Combin. 1 (1994) #R6.
 - P. Dembowski, F. Piper, Quasiregular collineation groups of finite projective planes, Math. Z. 99 (1967) 53–75.
+- D. Best, T. Marbach, R. J. Stones, I. M. Wanless, Covers and partial transversals of Latin squares, Des. Codes Cryptogr. 87 (2019) 1109–1136; arXiv:1712.02460 (Lemma 1; read; see Lemma F of [`notes/cayley_net.md`](notes/cayley_net.md)).
+- W. M. Kantor, Projective planes of type I-4, Geom. Dedicata 3 (1974) 335–346 ((2.3), (4.12); read).
+- D. R. Hughes, Planar division neo-rings, Trans. Amer. Math. Soc. 80 (1955) 502–527 (not read; cited from Kantor 1974).
 
 ## License
 
