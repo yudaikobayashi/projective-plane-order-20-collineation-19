@@ -21,7 +21,7 @@ Kramer 1985 (no homology of order 19, by computer, which we know only from its z
 |---|---|---|
 | Proposition 4, Theorem 6 (triangle type, by hand) | by hand | Ghinelli–Jungnickel 2003, Theorem 5.7(c) (read) |
 | D19 | Theorem D by hand + computer | — |
-| B, A1, A7 | computer (two programs each; the second program for A1 and both programs for A7 use a list of orbit matrices from a separate enumeration, not included; a third run for A7 that does not use it is in progress) | — |
+| B, A1, A7 | computer (two programs each; the second program for A1 and both programs for A7 use a list of orbit matrices from a separate enumeration, not included; a third run for A7 that does not use it also finds no solution) | — |
 | Theorem 19h (homology is normal) | by hand | CFSG (through Lemma 16 of `order7.md` in the other repository), Ghinelli–Jungnickel 2003 (through Proposition 12 of `sylow.md`) |
 | Proposition H7 (no element of order 7 commutes with a homology of order 19) | computer, two programs | — |
 | Theorem H1, Lemmas H2–H4 | by hand | Baer 1946 (absolute points of a polarity) for H3 |

@@ -60,7 +60,7 @@ AS_FIX=7 ./asearch 19 7 done19_a7.txt >> run19_a7.log      # type A7: g with 7 f
 
 - [`a/run19_a1.log`](a/run19_a1.log): `N=19 alpha=7: orthomorphisms g with g(-alpha g(x)) = alpha(x - g(x)): 297484, canonical: 16574`, then `fixed-column histogram (this session, all scanned g): 4:5981 7:7674 10:2256 13:210 16:7 19:1` and `all canonical g done: 445 g (of 16574 canonical, fix filter), nodes=1427010464, sols=0`. (The log has two sessions; the second skipped all g and printed the same last line.)
 - [`a/done19_a1.txt`](a/done19_a1.txt): 445 lines, all with 0 solutions.
-- The A7 run (7674 g) is in progress and its log is not included; on 2026-12-22, 4636 of the 7674 g were done, all with 0 solutions.
+- The A7 run: [`a/run19_a7.log`](a/run19_a7.log) ends with `all canonical g done: 7674 g (of 16574 canonical, fix filter), nodes=49029856362, sols=0`; [`a/done19_a7.txt`](a/done19_a7.txt) lists the finished g. The run was resumed several times (finished 2026-12-27).
 - Controls: `./asearch 7 2 done7.txt` → `all canonical g done: 6 g (of 6 canonical, fix filter), nodes=274, sols=4` ([`a/ctl7_a.log`](a/ctl7_a.log): 2 solutions with 7 fixed points, 2 with 1); `python check_a.py 2 ctl7_a.log` rebuilds the 4 planes (`plane True rho collineation True`, with the right number of fixed points). `./asearch 13 3 done13.txt` → `all canonical g done: 166 g (of 166 canonical, fix filter), nodes=371696, sols=0`.
 
 ### `afm` + `rowcsp` ([`a1_second/`](a1_second/))

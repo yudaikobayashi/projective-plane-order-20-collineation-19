@@ -10,9 +10,9 @@ With Theorem D of [`d19.md`](d19.md) (type D19 does not occur) this gives N_G(�
 |---|---|---|---|
 | B | `bfree` (row search) | `bsearch2` (row search, written separately, no shared code) | no solution in either |
 | A1 | `asearch` (row search) | `afm` + `rowcsp` (through the orbit matrices) | no solution in either |
-| A7 | `rowside` (the fixed rows, through the orbit matrix) | CP-SAT model of the same equations | no solution in either; a third run by `asearch` is in progress (no solution so far) |
+| A7 | `rowside` (the fixed rows, through the orbit matrix) | CP-SAT model of the same equations | no solution in either; a third run by `asearch`, which does not use the orbit matrix, finds no solution |
 
-The second program for A1 and both programs for A7 start from a list of orbit matrices (500 classes for B/A1, 1 class for A7). That list comes from a separate enumeration, which is not included here (see §5). Both programs for B, the first program for A1 and the unfinished `asearch` run for A7 do not use it. Our confidence: B 96%, A1 94%, A7 94%, Theorem T3 as a whole 92% (our own estimates after re-running the controls; not peer reviewed).
+The second program for A1 and both programs for A7 start from a list of orbit matrices (500 classes for B/A1, 1 class for A7). That list comes from a separate enumeration, which is not included here (see §5). Both programs for B, the first program for A1 and the `asearch` run for A7 do not use it. Our confidence: B 96%, A1 94%, A7 94%, Theorem T3 as a whole 92% (our own estimates after re-running the controls; not peer reviewed).
 
 The programs, logs and commands are in [`../code/order3/`](../code/order3/).
 
@@ -81,7 +81,7 @@ There are 297,484 such orthomorphisms g, and 16,574 up to multipliers. By Lemma 
   where X Y^{(−1)} is the multiset {x − y}, Tr_α(Z) = Z + αZ + α²Z, and the pencil cell of size 1 is included. This is a necessary condition.
 - `rowside` (depth-first over the cells, pruning by overlapping differences, with translation and multiplier symmetry): `RESULT contradiction (no solution)`, 952,784,955 nodes. With the multiplier symmetry switched off: 5,716,709,730 nodes = 6 × 952,784,955, as expected.
 - CP-SAT (`cpsat20.py`, a separate model of the same equations): `status INFEASIBLE`.
-- `asearch` with the 7674 g of type A7 (this does not use the orbit matrices): in progress. On 2026-12-22, 4636 of the 7674 g were done, all with no solution.
+- `asearch` with the 7674 g of type A7 (this does not use the orbit matrices): `all canonical g done: 7674 g (of 16574 canonical, fix filter), nodes=49029856362, sols=0` (finished 2026-12-27; the run was interrupted and resumed several times, so the log has several headers).
 
 **Controls.** N = 7 (PG(2, 8)): `asearch` finds 4 solutions, 2 of type A7 and 2 of type A1, all rebuilt and checked as planes with ρ a collineation (`check_a.py`); `rowside` finds the 6 solutions of the fixed-row problem (3 with the multiplier symmetry), all images of the real plane; CP-SAT finds a solution. N = 13: `asearch` finds none (166 canonical g). For `afm` and `rowcsp`: the labels of the real type-A1 group of PG(2, 8) survive `afm` and lift to a plane under `rowcsp`; for n = 8 the two orbit matrices give the same verdicts as an independent lift.
 
@@ -89,8 +89,7 @@ There are 297,484 such orthomorphisms g, and 16,574 up to multipliers. By Lemma 
 
 - Computed: the four searches of §2–§3 (and their controls). The reductions of §1–§3 are by hand and short.
 - The positive controls are for N = 7 only. For type B there is none with N ≥ 16 (in PG(2, q) the field automorphism of order 3 has fixed points in E); for A1, PG(2, 32) (N = 31) has such a group but was not used as a control. An error that only matters for large N is excluded only by the agreement of separately written programs.
-- The second method for A1 and both methods for A7 use the list of orbit matrices of §5, which we do not include. Both programs for B and `asearch` (A1, and the unfinished A7 run) do not use it.
-- The A7 run of `asearch` is not finished.
+- The second method for A1 and both methods for A7 use the list of orbit matrices of §5, which we do not include. Both programs for B and `asearch` (A1 and A7) do not use it.
 
 ## 5. The orbit matrices
 
